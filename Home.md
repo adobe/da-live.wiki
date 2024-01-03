@@ -9,9 +9,9 @@ While Microsoft SharePoint and Google Drive solve many common repository needs (
 
 ## Dark Alley is
 
-1. An S3-compatible content repository for docs, sheets, media, etc.
-2. A friendly browsing interface for said content repository.
-3. A friendly document-based authoring interface for said docs.
+1. An API to store docs, sheets, and media at scale.
+2. A UI for humans to create content.
+3. A content provider for AEM Edge Delivery Services.
 
 ## Dark Alley is not
 
@@ -19,6 +19,7 @@ While Microsoft SharePoint and Google Drive solve many common repository needs (
 2. A markdown editor
 3. A universal editor
 3. A SharePoint / Google Drive replacement.
+3. An AEM Assets replacement.
 4. Meant to host direct web traffic.
 
 ## Dark Alley is inspired by
