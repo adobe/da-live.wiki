@@ -22,7 +22,12 @@ First, both systems are almost universally used when making creative briefs that
 We also believe there will always be a use case for the "part time" content creators that wear a lot of hats. People who would rather work in a single system for their entire content creation lifecycle can and should continue to use the existing services. Only if someone finds using the existing systems to be lacking should they consider Dark Alley. We do think this will be a lot of people, but it won't be everyone.
 
 ### What is your roadmap?
-The current roadmap is based on internal discussions with the team measured against blocking issues for ideal VIP customers.
+The current roadmap is based on internal discussions with the team measured against blocking issues for ideal VIP customers. If you're still reading this, here's a few of the current (as of this writing) items:
+
+1. Editor improvements (see GH issues)
+1. Better Sidekick integration (edit > DA, proper preview detection, etc.)
+1. First-class collaboration tools
+1. Authorization (not be be confused with authentication)
 
 ### When can Dark Alley be used for a production site?
 For the right project, Dark Alley can be used today. There are limitations, most of which are documented in Github issues, but it is possible to ship a production site on Dark Alley today. If you want to be on the bleeding edge and understand what DA is currently lacking, please get in touch by starting a discussion (above).
