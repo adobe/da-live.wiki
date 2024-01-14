@@ -1,4 +1,4 @@
-# Project Dark Alley - One Page
+# One Page
 
 ## Abstract
 Project Dark Alley is a research project. Its goal is to be a first-class content provider to AEM Edge Delivery Services. It aims to provide a fully integrated and authenticated experience for common tasks that are hyper-specific to WCMS needs.
