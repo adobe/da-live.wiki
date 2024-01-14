@@ -1,0 +1,31 @@
+### What started this?
+"Never build your house on someone else's land."
+
+"Think of Word + AEM like Dreamweaver." - Making a single change across thousands of documents will require a lot of work. No (easy + fast + common) automations exist.
+
+"For not needing to train people on Word, we sure do a lot of training." - The complexity of authoring is in the project knowledge, not the UI of the editor. Often there is training to say what buttons in Word can or cannot impact a page.
+
+"Funny how applying rate limits to the wrong people can spur innovation." - Frustrations with MS Graph API + un-fixable SharePoint versioning limits + not enough innovation in Word for common tasks (linking images).
+
+"What happens first? Word and SharePoint become suitable for our needs or we build our needs."
+
+### Why the name Dark Alley?
+Anyone who is crazy enough to attempt this should realize this is a very dark alley to go down. For every pain point you may solve, you will create several others... "You can now link images, but versioning doesn't exist at all."
+
+"We go down dark alleys to see if there is light at the end of them."
+
+### Does this mean SharePoint or Google Drive go away?
+No.
+
+First, both systems are almost universally used when making creative briefs that funnel into your website. They will almost always be the "hand off" format between writers and web creators. 
+
+We also believe there will always be a use case for the "part time" content creators that wear a lot of hats. People who would rather work in a single system for their entire content creation lifecycle can and should continue to use the existing services. Only if someone finds using the existing systems to be lacking should they consider Dark Alley. We do think this will be a lot of people, but it won't be everyone.
+
+### What is your roadmap?
+The current roadmap is based on internal discussions with the team measured against blocking issues for ideal VIP customers.
+
+### When can Dark Alley be used for a production site?
+For the right project, Dark Alley can be used today. There are limitations, most of which are documented in Github issues, but it is possible to ship a production site on Dark Alley today. If you want to be on the bleeding edge and understand what DA is currently lacking, please get in touch by starting a discussion (above).
+
+### What are the licensing costs?
+Dark Alley is free to use for all AEM Edge Delivery Services customers. This is subject to change based on business priorities.
