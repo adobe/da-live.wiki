@@ -17,7 +17,7 @@ While Microsoft SharePoint and Google Drive solve many common repository needs (
 
 1. A WYYSIWYG editor
 2. A markdown editor
-3. A universal editor
+3. An SPA editor
 3. A SharePoint / Google Drive replacement.
 3. An AEM Assets replacement.
 4. Meant to host direct web traffic.
@@ -31,7 +31,8 @@ While Microsoft SharePoint and Google Drive solve many common repository needs (
 ## Dark Alley goals
 1. Provide a rich, performant, scalable, and stable API that eclipses what Microsoft Graph + SharePoint provides.
 2. Get feature parity with Word editing. Including muscle memory behaviors like keyboard shortcuts.
-3. Provide instant content previews.
+3. Provide real-time content previews.
+4. Provide real-time collaboration.
 
 ## Dark Alley principles
 1. No markdown. - Markdown is great for viewing and writing, but provides a poor developer experience when considering different flavors and the ubiquity of DOM APIs.
@@ -52,10 +53,10 @@ After much research, the Dark Alley POC is done. The next phase is to provide en
 
 ### Getting to the pilot
 1. Editor - still needs a tremendous amount of work
-2. IMS Authentication
+2. IMS Authentication - DONE
 3. Browser - pivot to Web Components, support all common ops: move, delete, replace, etc.
-4. DAC / DAS - Better separation between the editor and the Worker
+4. DAC / DAS - Better separation between the editor and the Worker - DONE
 
 ## Research
-1. What type of content repository? ~Filesystem~, ~Sling / AEM~, ~MongoDB~, ~Azure Blob Storage~, S3 / R2.
-2. What editor? ~CKEditor~, ~WYSIWYGHTML~, ~TinyMCE~, ProseMirror. - A relatively sane API with a lot of prior art, examples, plugins, collaborative features, comments, etc. You just have to build it all. Maybe most importantly is the UX is 100% customizable to provide an experience Adobe customers are used to.
+1. What type of content repository? ~Filesystem~, ~Sling / AEM~, ~MongoDB~, ~Azure Blob Storage~, S3-compatible storage.
+2. What editor? ~CKEditor~, ~WYSIWYGHTML~, ~TinyMCE~, ProseMirror. - A relatively sane API with a lot of prior art, examples, plugins, collaborative features, comments, etc. You just have to build it all. Maybe most importantly is the UX is 100% customizable to provide an experience Adobe customers expect.
