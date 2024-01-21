@@ -21,10 +21,16 @@ First, both systems are almost universally used when making creative briefs that
 
 We also believe there will always be a use case for the "part time" content creators that wear a lot of hats. People who would rather work in a single system for their entire content creation lifecycle can and should continue to use the existing services. Only if someone finds using the existing systems to be lacking should they consider Dark Alley. We do think this will be a lot of people, but it won't be everyone.
 
+### Does this mean AEM authoring tools go away?
+No.
+
+We believe there's a lot of different use cases to cover, and Dark Alley is only one path. Dark Alley is not meant to be an SPA editor or an in-context (wysiwyg) editor. It's un-apologetically a document-based editor meant to be compatible with CMD + A, CMD + C, CMD + V workflows from Word or Google Docs.
+
 ### What is your roadmap?
 The current roadmap is based on internal discussions with the team measured against blocking issues for ideal VIP customers. If you're still reading this, here's a few of the current (as of this writing) items:
 
 1. Editor improvements (see GH issues)
+1. Versioning
 1. Better Sidekick integration (edit > DA, proper preview detection, etc.)
 1. First-class collaboration tools
 1. Authorization (not be be confused with authentication)
