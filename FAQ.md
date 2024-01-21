@@ -39,4 +39,4 @@ The current roadmap is based on internal discussions with the team measured agai
 For the right project, Dark Alley can be used today. There are limitations, most of which are documented in Github issues, but it is possible to ship a production site on Dark Alley today. If you want to be on the bleeding edge and understand what DA is currently lacking, please get in touch by starting a discussion (above).
 
 ### What are the licensing costs?
-Dark Alley is free to use for all AEM Edge Delivery Services customers. This is subject to change based on business priorities.
+Get in touch.
