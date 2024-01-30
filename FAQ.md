@@ -9,6 +9,9 @@
 
 "What happens first? Word and SharePoint become suitable for our needs or we build our needs."
 
+### Who is working on this?
+A collaborative team of weekend warrior engineers from Adobe and other partners. You can see the full list: https://github.com/adobe/da-live/graphs/contributors
+
 ### Why the name Dark Alley?
 Anyone who is crazy enough to attempt this should realize this is a very dark alley to go down. For every pain point you may solve, you will create several others... "You can now link images, but versioning doesn't exist at all."
 
