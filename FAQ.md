@@ -24,6 +24,9 @@ First, both systems are almost universally used when making creative briefs that
 
 We also believe there will always be a use case for the "part time" content creators that wear a lot of hats. People who would rather work in a single system for their entire content creation lifecycle can and should continue to use the existing services. Only if someone finds using the existing systems to be lacking should they consider Dark Alley. We do think this will be a lot of people, but it won't be everyone.
 
+### Do I have to do another migration if I'm already on EDS?
+It's a bit nuanced, but the short answer is not really. Dark Alley stores content in the same format as `*.plain.html`. This means there's no migration or transformation of content that needs to be done. This also means that Sidekick's copy document source feature also works transparently. You still need to _move_ the content, but DA can handle a lot of that work for you.
+
 ### Does this mean AEM authoring tools (Touch UI, Universal Editor, etc.) go away?
 No.
 
