@@ -45,6 +45,8 @@ import './tag-browser.js';
 (async function init() {
   const { project, token } = await DA_SDK;
   const tagBrowser = document.createElement('da-tag-browser');
+  tagBrowser.project = project;
+  tagBrowser.token = token;
   document.body.append(tagBrowser);
 }());
 ```
