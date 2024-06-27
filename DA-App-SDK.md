@@ -29,7 +29,3 @@ export default async function decorate(el) {
 Visit: https://da.live/app/aemsites/geometrixx/{branch-name}/tools/tags
 
 For local development, you can use a branch name of `local` which will send requests to `http://localhost:3000`.
-
-### Notes
-1. It is important to publish the page hosting your block. Some projects keep `aem.page` behind authentication and you want to provide a seamless single sign in experience.
-2. You break it, you buy it. Failure to respect AEM Edge Delivery Services content APIs for JSON and HTML will result in content that cannot be previewed or published nor will it be editable in DA.
