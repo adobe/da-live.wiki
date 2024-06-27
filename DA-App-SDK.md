@@ -32,5 +32,4 @@ For local development, you can use a branch name of `local` which will send requ
 
 ### Notes
 1. It is important to publish the page hosting your block. Some projects keep `aem.page` behind authentication and you want to provide a seamless single sign in experience.
-2. You have 500ms to import the DA_SDK. At 500ms, a message containing project details will be sent from da.live to your block. If the SDK has not been imported by then, it will miss the message.
-3. You break it, you buy it. Failure to respect AEM Edge Delivery Services content APIs for JSON and HTML will result in content that cannot be previewed or published nor will it be editable in DA.
+2. You break it, you buy it. Failure to respect AEM Edge Delivery Services content APIs for JSON and HTML will result in content that cannot be previewed or published nor will it be editable in DA.
