@@ -10,22 +10,47 @@ The Dark Alley App SDK allows you to work with protected Dark Alley content. Thi
 
 1. **A site** - ex: https://main--geometrixx--aemsites.aem.live
 2. **A page** - ex: https://main--geometrixx--aemsites.aem.live/tools/tags.html
-3. **A block** - ex: https://main--geometrixx--aemsites.aem.live/blocks/tag-browser
+3. **An app** - ex: https://main--geometrixx--aemsites.aem.live/tools/tags/tags.js
 
 ### TLDR Code
 
-#### tag-browser.js
-```js
-import DA_SDK from 'https://da.live/nx/sdk.js';
+#### /tools/tags.html
 
-export default async function decorate(el) {
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DA App SDK Sample</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <link rel="icon" href="data:,">
+    <!-- Import DA App SDK -->
+    <script src="https://da.live/nx/utils/sdk.js" type="module"></script>
+    <!-- Project App Logic -->
+    <script src="/tools/tags/tags.js" type="module"></script>
+  </head>
+  <body>
+  </body>
+</html>
+```
+
+
+#### /tools/tags/tags.js
+```js
+// Import SDK
+import DA_SDK from 'https://da.live/nx/utils/sdk.js';
+
+// Import Web Component
+import './tag-browser.js';
+
+(async function init() {
   const { project, token } = await DA_SDK;
-  // Do cool stuff
-}
+  const tagBrowser = document.createElement('da-tag-browser');
+  document.body.append(tagBrowser);
+}());
 ```
 
 ### Visit your app on da.live
 
-Visit: https://da.live/app/aemsites/geometrixx/{branch-name}/tools/tags
+Visit: https://da.live/apps/custom/aemsites/geometrixx/{branch-name}/tools/tags
 
 For local development, you can use a branch name of `local` which will send requests to `http://localhost:3000`.
