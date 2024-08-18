@@ -1,10 +1,10 @@
 The Dark Alley App SDK allows you to work with protected Dark Alley content. This allows you to build **_fully authenticated_** custom apps for your creators when you have a special use case Dark Alley does not cover out of the box.
 
 ## Supported experiences
-1. Fullscreen apps
-2. Library add-ons - (coming soon)
+1. Fullscreen apps - Great for creating first-class fullscreen apps that can integrate with the entire Adobe Experience Cloud
+2. Library plugins - Great for enabling integrations into DA's library.
 
-## Getting Started
+## Example
 
 ### You will need
 
@@ -12,7 +12,10 @@ The Dark Alley App SDK allows you to work with protected Dark Alley content. Thi
 2. **A page** - ex: https://main--geometrixx--aemsites.aem.live/tools/tags.html
 3. **An app** - ex: https://main--geometrixx--aemsites.aem.live/tools/tags/tags.js
 
-### TLDR Code
+### Build
+
+#### Note
+The SDK is based on the secure [PostMessage](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) API. This API allows the SDK to securely pass messages between DA and your application. While not required, importing the SDK in HTML is recommended as it will ensure your application is ready to receive messages from DA.
 
 #### /tools/tags.html
 
@@ -33,7 +36,6 @@ The Dark Alley App SDK allows you to work with protected Dark Alley content. Thi
 </html>
 ```
 
-
 #### /tools/tags/tags.js
 ```js
 // Import SDK
@@ -43,16 +45,31 @@ import DA_SDK from 'https://da.live/nx/utils/sdk.js';
 import './tag-browser.js';
 
 (async function init() {
-  const { project, token } = await DA_SDK;
+  const { context, token } = await DA_SDK;
   const tagBrowser = document.createElement('da-tag-browser');
-  tagBrowser.project = project;
+  tagBrowser.context = context;
   tagBrowser.token = token;
   document.body.append(tagBrowser);
 }());
 ```
 
-### Visit your app on da.live
+#### Optional: /tools/sidekick/config.json
+If you wish to create a **library plugin**, you will need to add a plugin entry in your sidekick config.json.
 
-Visit: https://da.live/apps/custom/aemsites/geometrixx/{branch-name}/tools/tags
+```json
+"plugins": [
+    {
+      "id": "tags",
+      "title": "Tag Browser",
+      "environments": ["da-edit"],
+      "url": "https://main--geometrixx--aemsites.hlx.live/tools/tags.html"
+    }
+]
+```
+
+#### Test
+Visit (fullscreen): https://da.live/app/aemsites/geometrixx/tools/tags?ref={branch-name}
+
+Visit (library plugin): https://da.live/edit?ref={branch-name}#/aemsites/geometrixx/drafts/developer/plugin-demo
 
 For local development, you can use a branch name of `local` which will send requests to `http://localhost:3000`.
