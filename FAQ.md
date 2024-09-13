@@ -38,8 +38,4 @@ No.
 We believe there's a lot of different use cases to cover, and DA is only one path. DA is not meant to be an SPA editor or an in-context (wysiwyg) editor. It's un-apologetically a document-based editor meant to be compatible with CMD + A, CMD + C, CMD + V workflows from Word or Google Docs.
 
 ### What started this?
-"Never build your house on someone else's land." - Selling a solution that requires two vendors can be a barrier to entry for customers.
-
-"For not needing to train people on Word, we sure do a lot of training." - The complexity of authoring is in the project knowledge, not the UI of the editor. Often there is training to say what buttons in Word can or cannot impact a page.
-
-"Funny how applying rate limits to the wrong people can spur innovation." - Frustrations with APIs caused unnecessary churn in certain problem domains.
+While many projects can benefit from the approachability of known content management systems, other projects can benefit from the tools and technologies provided by the Adobe Experience Cloud ecosystem. DA was built to provide a familiar document authoring interface and pair it with content management APIs backed by Adobe services.
