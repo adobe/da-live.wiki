@@ -10,7 +10,11 @@ Yes. DA is an Edge Delivery Services document-based content provider just like S
 Several teams from Adobe working in collaboration with Adobe partners. You can see the full list: https://github.com/adobe/da-live/graphs/contributors
 
 ### Do I have to do another migration if I'm already on Google Drive or SharePoint?
-It's a bit nuanced, but the short answer is no. DA stores content in the same format as AEM Edge Delivery Services. This means there's no migration or transformation of content that needs to be done. This also means that you can freely move between your existing content provider and DA.
+It's a bit nuanced, but the short answer is no. DA stores content in the same format as AEM Edge Delivery Services. This has the following implications: 
+
+1. There's no migration or transformation of content that needs to be done.
+2. No changes to your project codebase needs to be done.
+3. You can freely move between your existing content provider (SharePoint / Google Drive) and DA.
 
 ### Does this mean SharePoint or Google Drive go away?
 No.
