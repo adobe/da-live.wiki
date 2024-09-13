@@ -9,15 +9,15 @@ Yes. DA is an Edge Delivery Services document-based content provider just like S
 ### Who is working on and supporting this?
 Several teams from Adobe working in collaboration with Adobe partners. You can see the full list: https://github.com/adobe/da-live/graphs/contributors
 
+### Do I have to do another migration if I'm already on Google Drive or SharePoint?
+It's a bit nuanced, but the short answer is no. DA stores content in the same format as AEM Edge Delivery Services. This means there's no migration or transformation of content that needs to be done. This also means that you can freely move between your existing content provider and DA.
+
 ### Does this mean SharePoint or Google Drive go away?
 No.
 
 First, both systems are almost always used when making content that funnels into your web content management system (WCMS).
 
 Also, depending on the persona, the familiarity of SharePoint or Google Drive may still be the preferred authoring tool.
-
-### Do I have to do another migration if I'm already on Google Drive or SharePoint?
-It's a bit nuanced, but the short answer is no. DA stores content in the same format as `*.plain.html`. This means there's no migration or transformation of content that needs to be done. This also means that Sidekick's copy document source feature also works transparently. You still need to _move_ the content, but DA can handle a lot of that work for you.
 
 ### What is your roadmap?
 The current roadmap is based on internal discussions with the team measured against blocking issues for ideal VIP customers. If you're still reading this, here's a few of the current (as of this writing) items:
