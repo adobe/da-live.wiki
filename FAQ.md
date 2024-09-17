@@ -28,7 +28,7 @@ Mostly no.
 
 First, both systems are almost always used when making content that funnels into your web content management system (WCMS).
 
-Also, depending on the persona, the familiarity of SharePoint or Google Drive may still be the preferred authoring tool.
+Also, depending on the persona, the familiarity of SharePoint or Google Drive may still be the preferred authoring tool. If you have multiple projects, you may find SharePoint or Google Drive is a better fit for some projects.
 
 ### What is your roadmap?
 The current roadmap is based on internal discussions with the team measured against blocking issues for ideal VIP customers. If you're still reading this, here's a few of the current (as of this writing) items:
