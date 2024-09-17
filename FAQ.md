@@ -4,7 +4,7 @@ Yes. DA is an Edge Delivery Services document-based content provider just like S
 **Note:** if you choose to use DA in production context:
 
 1. AEM Edge Delivery Services still provides 99.99% uptime for the delivery of your site.
-2. Please reach out on Discord to ensure you are supported through the lifecycle of your project.
+2. Please reach out on Slack, Discord, or Teams to ensure you are supported through the lifecycle of your project.
 
 ### Who is working on and supporting this?
 Several teams across Adobe working in collaboration with Adobe partners. You can see the full list: 
