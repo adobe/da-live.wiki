@@ -12,12 +12,15 @@ Several teams from Adobe working in collaboration with Adobe partners. You can s
 ### Do I have to do another migration if I'm already on Google Drive or SharePoint?
 It's a bit nuanced, but the short answer is no. DA stores content in the same format as AEM Edge Delivery Services. This has the following implications: 
 
-1. There's no migration or transformation of content that needs to be done.
-2. No changes to your project codebase needs to be done.
-3. You can freely move between your existing content provider (SharePoint / Google Drive) and DA.
+1. There's no transformation of content that needs to be done.
+2. No changes to your project codebase need to be done.
+3. If you decided DA does not fit your project, your content can be moved back to SharePoint or Google Drive easily.
+
+### Where is DA content stored?
+DA content is stored within the same infrastructure as AEM Edge Delivery Services. It is stored free from other cloud providers like SharePoint, OneDrive, Google Drive, Dropbox, etc.
 
 ### Does this mean SharePoint or Google Drive go away?
-No.
+Mostly no.
 
 First, both systems are almost always used when making content that funnels into your web content management system (WCMS).
 
