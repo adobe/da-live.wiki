@@ -45,7 +45,7 @@ import DA_SDK from 'https://da.live/nx/utils/sdk.js';
 import './tag-browser.js';
 
 (async function init() {
-  const { context, token, actions } = await DA_SDK;
+  const { project, token, actions } = await DA_SDK;
   const tagBrowser = document.createElement('da-tag-browser');
   tagBrowser.project = project;
   tagBrowser.token = token;
