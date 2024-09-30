@@ -45,13 +45,38 @@ import DA_SDK from 'https://da.live/nx/utils/sdk.js';
 import './tag-browser.js';
 
 (async function init() {
-  const { context, token } = await DA_SDK;
+  const { context, token, actions } = await DA_SDK;
   const tagBrowser = document.createElement('da-tag-browser');
-  tagBrowser.context = context;
+  tagBrowser.project = project;
   tagBrowser.token = token;
+  tagBrowser.actions = actions;
   document.body.append(tagBrowser);
 }());
 ```
+
+#### /tools/tags/tagbrowser.js
+```js
+import { LitElement } from 'https://da.live/deps/lit/lit-all.min.js';
+
+export default class DaTagSelector extends LitElement {
+  static properties = {
+    project: { type: String },
+    token: { type: String },
+    actions: { type: Object },
+    parent: { type: Object },
+  };
+
+  myButtonClicked(e) {
+    e.preventDefault();
+
+    // ... collect the text to insert in the document
+    const newText = ...
+
+    this.actions.sendText(newText); // Put the text at the cursor in the doc
+    this.actions.closeLibrary();    // Optional, this will close the plugin widget
+  }
+```
+
 
 #### Optional: /tools/sidekick/config.json
 If you wish to create a **library plugin**, you will need to add a plugin entry in your sidekick config.json.
@@ -62,7 +87,7 @@ If you wish to create a **library plugin**, you will need to add a plugin entry 
       "id": "tags",
       "title": "Tag Browser",
       "environments": ["da-edit"],
-      "url": "https://main--geometrixx--aemsites.hlx.live/tools/tags.html"
+      "path": "/tools/tags.html"
     }
 ]
 ```
