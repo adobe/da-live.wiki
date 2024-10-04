@@ -1,3 +1,6 @@
+### Intro
+This is an un-official hackathon with no budget. Several team members will be in town the following week for the Helix Workshop and we are doing a small gathering the week before in the Basel office. Exact days have not been determined.
+
 ### Agenda
 
 > I hear this is an operations workshop, are you going to operate all day?
@@ -10,9 +13,14 @@ of programming and coding.
 The main purpose of the hackathon is social: allow the team to reconnect, meet new team members for the first time, and work on
 stuff that won't fit neatly into a 45-minute Teams meeting.
 
-#### Topics
-* Single Bucket
+#### Pre-topics
+Topics that should be complete by December and will impact discussions:
+
+* Single bucket
 * On-call
-* DA Admin
-* Locked files
+
+#### Topics
+* On-call feedback
+* ~Locked files~ User authorization
 * content.da.live authentication
+* Bring DA & UE closer together
