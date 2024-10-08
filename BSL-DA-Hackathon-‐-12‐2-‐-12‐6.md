@@ -24,3 +24,4 @@ Topics that should be complete by December and will impact discussions:
 * ~Locked files~ User authorization
 * content.da.live authentication
 * Bring DA & UE closer together
+* Collab for sheets
