@@ -25,3 +25,8 @@ Topics that should be complete by December and will impact discussions:
 * content.da.live authentication
 * Bring DA & UE closer together
 * Collab for sheets
+
+#### Attendees
+1. [@bosschaert](https://github.com/bosschaert)
+1. [@karlpaulse](https://github.com/karlpauls)
+1. [@auniverseaway](https://github.com/auniverseaway)
