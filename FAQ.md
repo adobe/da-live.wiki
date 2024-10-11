@@ -1,5 +1,5 @@
 ### Can I use DA in production?
-Yes. DA is an Edge Delivery Services document-based content provider just like SharePoint and Google Drive. It is considered an _early-access technology preview_ but you are encouraged to use it in production if it fits your needs.
+Yes. DA is an Edge Delivery Services document-based content provider just like SharePoint and Google Drive. It is considered an Adobe _early-access technology preview_ but you are encouraged to use it in production if it fits your needs.
 
 **Note:** if you choose to use DA in production context:
 
@@ -24,17 +24,36 @@ It's a bit nuanced, but the short answer is no. DA stores content in the same fo
 DA content is stored within the same infrastructure as AEM Edge Delivery Services. It is stored free from other cloud providers like SharePoint, OneDrive, Google Drive, Dropbox, etc.
 
 ### Does this mean SharePoint or Google Drive go away?
-Mostly no.
+Probably not.
 
 First, both systems are almost always used when making content that funnels into your web content management system (WCMS).
 
-Also, depending on the persona, the familiarity of SharePoint or Google Drive may still be the preferred authoring tool. If you have multiple projects, you may find SharePoint or Google Drive is a better fit for some projects.
+Also, depending on the persona, the familiarity of SharePoint or Google Drive may still be the preferred authoring tool. If you have multiple projects, you may find SharePoint or Google Drive is a better fit for some authors.
 
 ### What is your roadmap?
-The current roadmap is based on internal discussions with the team measured against blocking issues for ideal VIP customers. If you're still reading this, here's a few of the current (as of this writing) items:
+The current roadmap is based on blocking issues for VIP customers and items that improve operational efficiency. If you're still reading this, here's a few of the current (as of this writing) items:
 
-1. General improvements (see GH issues)
-1. Granular authorization (not be be confused with authentication)
+1. Fine-grained authorization
+1. Self-service disaster recovery
+1. Sheet collaboration
+1. Broaden localization use-cases
+    1. Config-less hardening
+1. Browse improvements
+    1. Sort by date
+    1. Select all
+    1. Move
+    1. Preview & publish
+    1. Copy URLs
+1. Search & replace improvements
+    1. Recipe - search by block name
+    1. Recipe - search by metadata key
+1. General editor improvements (see GH issues)
+1. Library improvements
+    1. Support new page plugins
+    1. Move to AEM library schema
+    1. Support full-screen modal
+    1. Move AEM Asset button into library
+    1. Make AEM Tags first-class citizen (currently SDK plugin on bacom-sandbox)
 
 ### What are the licensing costs?
 At the time of writing, DA is available to all Edge Delivery customers as an early-access technology preview.
