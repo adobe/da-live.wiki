@@ -28,5 +28,5 @@ Topics that should be complete by December and will impact discussions:
 
 #### Attendees
 1. [@bosschaert](https://github.com/bosschaert)
-1. [@karlpaulse](https://github.com/karlpauls)
+1. [@karlpauls](https://github.com/karlpauls)
 1. [@auniverseaway](https://github.com/auniverseaway)
