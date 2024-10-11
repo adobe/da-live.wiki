@@ -38,6 +38,8 @@ The current roadmap is based on blocking issues for VIP customers and items that
 1. Sheet collaboration
 1. Broaden localization use-cases
     1. Config-less hardening
+    1. Connector API documentation
+    1. DNT Query Language (DNTQL)
 1. Browse improvements
     1. Sort by date
     1. Select all
