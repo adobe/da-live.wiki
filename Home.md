@@ -1,7 +1,7 @@
 # One Page
 
 ## Abstract
-Document Authoring (DA) is a research project. It provides a fully integrated and authenticated experience for common tasks that are hyper-specific to web content management (WCMS) needs.
+Document Authoring is an early-access technology preview from Adobe. It provides a fully integrated and authenticated experience for common tasks that are hyper-specific to web content management (WCMS) needs.
 
 While Microsoft SharePoint and Google Drive solve many content management needs (compliance, authentication, authorization, versioning, collaboration, etc.) they are not tailor made for the needs of AEM Edge Delivery Customers. When pushed to their limits, these existing content repositories can have a feeling of, "square peg in a round hole." Companies of a certain size with certain acceptance criteria may find these tools cumbersome.
 
