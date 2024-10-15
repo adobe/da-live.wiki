@@ -23,6 +23,7 @@ Topics that should be complete by December and will impact discussions:
 * On-call / Ops feedback
 * ~Locked files~ / user authorization
 * content.da.live authentication
+* Service-level authorizations
 * DA ❤️ UE idea share 
 * Collab for sheets
 
