@@ -98,3 +98,26 @@ Visit (fullscreen): https://da.live/app/aemsites/geometrixx/tools/tags?ref={bran
 Visit (library plugin): https://da.live/edit?ref={branch-name}#/aemsites/geometrixx/drafts/developer/plugin-demo
 
 For local development, you can use a branch name of `local` which will send requests to `http://localhost:3000`.
+
+## Notify your users
+The best way to notify your users of the fullscreen apps you build is to use Sidekick.
+
+### /tools/sidekick/config.json
+```json
+{
+  "project": "Block Collection"
+  "apps": [
+    {
+      "title": "App demo",
+      "description": "This is a sample app using the DA SDK.",
+      "image": "https://main--da-block-collection--aemsites.hlx.page/media_1061934561e8a4f01907e616a0ce0e4b74d63b92e.jpeg",
+      "url": "https://da.live/app/aemsites/da-block-collection/tools/demo-app"
+    }
+  ]
+}
+```
+
+### Visit
+https://da.live/apps#/aemsites/da-block-collection
+
+At the top of the page you will see a section for the apps you list in Sidekick.
