@@ -31,3 +31,4 @@ Topics that should be complete by December and will impact discussions:
 1. [@bosschaert](https://github.com/bosschaert)
 1. [@karlpauls](https://github.com/karlpauls)
 1. [@auniverseaway](https://github.com/auniverseaway)
+1. [@jenssingler](https://github.com/jenssingler) (Tue-Thu)
