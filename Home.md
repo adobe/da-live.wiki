@@ -31,8 +31,10 @@ While Microsoft SharePoint and Google Drive solve many content management needs 
 ## Document Authoring goals
 1. Provide a rich, performant, scalable, and stable API that eclipses what Microsoft Graph + SharePoint provides.
 2. Get feature parity with Word editing. Including muscle memory behaviors like keyboard shortcuts.
-3. Provide real-time content previews.
-4. Provide real-time collaboration.
+3. Provide first-class bulk operation tools like localization, search & replace, versioning, and more.
+4. Integrate with the larger Adobe Experience Cloud ecosystem: AEM Assets, AEM Tags, Adobe IO Runtime, etc.
+5. Provide real-time content previews.
+6. Provide real-time collaboration.
 
 ## Document Authoring principles
 1. No markdown. - Markdown is great for viewing and writing but provides a poor developer experience when considering different flavors and the ubiquity of DOM APIs.
