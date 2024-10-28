@@ -1,6 +1,7 @@
 ## Create a page
 
-### my-upload.js
+### Browser
+#### my-upload.js
 ```js
 import DA_SDK from 'https://da.live/nx/utils/sdk.js';
 
@@ -28,8 +29,39 @@ const MOCK_PAGE = `
 }());
 ```
 
+### Node (20+)
+**Note:** You will need to obtain and provide your own authorization token. We have provided an anonymous implementation below.
 
+#### index.js
+```js
+const DA_API = 'https://admin.da.live/source';
+const ORG = 'aemsites';
+const REPO = 'da-block-collection';
 
+const MOCK_PAGE = `
+  <body>
+    <header></header>
+    <main><div><h1>Hello World</h1></div></main>
+    <footer></footer>
+  </body>`;
+
+(async () => {
+  const body = new FormData();
+  const data = new Blob([MOCK_PAGE], { type: 'text/html' });
+  body.set('data', data);
+  
+  // const headers = { Authorization: `Bearer {{YOUR_TOKEN_HERE}}` };
+  const opts = { method: 'POST', body, headers };
+
+  const path = `${DA_API}/${ORG}/${REPO}/drafts/cmillar/node-demo.html`;
+  const resp = await fetch(path, opts);
+  console.log(resp.status);
+})();
+```
+
+```bash
+node index.js
+```
 
 
 ## Get a streaming list of pages under a path
