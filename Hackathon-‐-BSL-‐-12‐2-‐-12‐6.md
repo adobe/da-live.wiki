@@ -21,7 +21,7 @@ Topics that should be complete by December and will impact discussions:
 
 #### Topics
 * On-call / Ops feedback
-* ~Locked files~ / user authorization
+* Security / ~Locked files~ / user authorization
 * content.da.live authentication
 * Service-level authorizations
 * DA ❤️ UE idea share 
@@ -33,3 +33,4 @@ Topics that should be complete by December and will impact discussions:
 1. [@auniverseaway](https://github.com/auniverseaway)
 1. [@jenssingler](https://github.com/jenssingler) (Tue-Thu)
 1. [@bstopp](https://github.com/bstopp)
+1. [@chrischrischris](https://github.com/chrischrischris)
