@@ -26,6 +26,7 @@ Topics that should be complete by December and will impact discussions:
 * Service-level authorizations
 * DA ❤️ UE idea share 
 * Collab for sheets
+* Update documentation, include in www.aem.live
 
 #### Attendees
 1. [@bosschaert](https://github.com/bosschaert)
@@ -34,3 +35,4 @@ Topics that should be complete by December and will impact discussions:
 1. [@jenssingler](https://github.com/jenssingler) (Tue-Thu)
 1. [@bstopp](https://github.com/bstopp)
 1. [@chrischrischris](https://github.com/chrischrischris)
+1. @trieloff (Tue-Thu)
