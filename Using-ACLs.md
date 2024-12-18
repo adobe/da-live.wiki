@@ -1,10 +1,10 @@
 _**Note that this feature is currently under development and not yet released**_
 
-Each folder and document in DA can have Access Control definitions. This allows an administrator to specify who can see pages and who can edit.
+Each folder and document in DA can have Access Control definitions. This allows an administrator to specify who can see documents and who can edit.
 
 ## Declaring ACLs
 
-ACLs are declared on the owner organisation level configuration in a sheet called `permissions`. For example:
+ACLs are declared on the owning organisation level configuration in a sheet called `permissions`. For example:
 
 <img width="1164" alt="config" src="https://github.com/user-attachments/assets/10fd4773-c123-4b19-b008-9a8f3d80fe33" />
 
@@ -13,28 +13,28 @@ ACLs are declared on the owner organisation level configuration in a sheet calle
 
 Permissions are defined as actions on a per-path basis. Each path listed gives allowable actions to individual users or IMS groups. They are specified in the `actions` column:
 
-* `read`: the user can read resources on the path
-* `write`: the user can write resources on the path; `write` implies `read` permissions too
-* ` ` (nothing): the user does not have any permission on the path
+* `read`: the user can read resources for this path
+* `write`: the user can write resources for this path; `write` implies `read` permissions too
+* ` ` (nothing): the user does not have any permission for this path
 
 ## Groups
 
-Users/groups are specified in the `groups` column. This is a comma-separated list of user emails and/or IMS Org/IMS group tuples. The IMS IDs can also be used instead of the descriptive name or email address.
+Users/groups are specified in the `groups` column. This is a comma-separated list of user emails and/or IMS Org/IMS group tuples. The IMS IDs can also be used instead of the IMS descriptive name or email address.
 
 ## Path syntax
 
-The following path syntax is supported:
+The following syntax is supported for paths:
 
-* `/project/dir/document1` - matches this specific document (`document1`) and nothing else. In the above screenshot `joe@bloggs.org` is given write access to the `/project2/newsite/docs/factsheet` document
-* `/project/dir/sheet1.json` - matches this specific sheet (`sheet1`) and nothing else
-* `/project/dir/img1.jpeg` - matches this specific image (`img1.jpeg`) and nothing else
-* `/project/dir/subdir1` - matches this specific folder (`subdir1`) and nothing else
+* `/project/dir/document1` - matches this specific document (`document1`). In the above screenshot `joe@bloggs.org` is given write access to the `/project2/newsite/docs/factsheet` document
+* `/project/dir/sheet1.json` - matches this specific sheet (`sheet1`)
+* `/project/dir/img1.jpeg` - matches this specific image (`img1.jpeg`). Also applies to PDFs, videos, audio files, etc.
+* `/project/dir/subdir1` - matches this specific folder (`subdir1`)
 * `/project/dir/*` - matches all documents and folders _**under**_ `/project/dir` but does not match the `dir` folder itself. In the above screenshot `joe@bloggs.org` is given read access to all documents and folders under `/project2/newsite`
 * `/project/dir/+*` - matches all documents and folders under `/project/dir` including the `dir` folder itself. This effectively is the same as the previous item with the containing folder added. In the above screenshot users in the IMS group `IMS Org A/IMS Group` are given _no_ access to `/project2/newsite/notes` and its subfolders and documents.
 
-Note that the path syntax for both a folder and a document is identical. If it is necessary to distinguish between these - when there is a folder with the same name as a document, a document can also be addressed as `/project/dir/document1.html`
+Note that the path syntax for both a folder and a document is identical. If it is necessary to distinguish between these, when there is a folder with the same name as a document, a document can also be addressed with its `.html` suffix: `/project/dir/document1.html`
 
-The order in which paths are specified in the sheet is not important. At runtime the paths are sorted by length and for each group the longest matching path is used.
+The order of the rows in the sheet is not important. At runtime the paths are sorted by length and for each group the longest matching path is used.
 
 Where 'documents' are mentioned above this means text documents, sheets and other resources such as PDFs, videos and audio files.
 
@@ -59,13 +59,13 @@ The ACL lookup also finds that `harry@bloggs.org` has write permissions to `/+*`
 
 ## Example
 
-As an example let's walk through the above screenshot.
+As an example let's walk through the [above screenshot](https://github.com/adobe/da-live/wiki/Using-ACLs#declaring-acls).
 
 Lines:
  
 2. Both `joe@bloggs.org` and `harry@bloggs.org` have `write` permissions to the root of the `MyOrg` organisation. Having `write` permission also means they have `read` permission. This means that they can list all projects and they can have full access to any project not further specified in the ACL sheet. If we assume there was a `/project3` then both have full `write` access to that.  
 3. `joe@bloggs.org` has its permissions taken away for the `/project1` project. So Joe can't access any documents or folders under `/project1`. As the `.../+*` syntax is used Joe can also not list the contents of the `/project1` folder itself.
-4. Any user in `IMS Org A/IMS Group` or in `IMS Org B/IMS Group 2` has read access to `/project2/newsite` and it's subfolders and documents. Because the `.../+*` syntax is used these users also have rights to list the `/project2/newsite` folder itself. `joe@bloggs.org` and `harry@bloggs.org` already have `write` access to this folder and its subfolders. Even if they are in these IMS Org+Group the fact that they have `write` permission is not taken away as the write permission is granted on their email address.
-5. `joe@bloggs.org` is only given `read` access to subfolders and documents of `/project2/newsite/docs`. So this line takes away the `write` access from line 2 for these paths. Note that `harry@bloggs.org` still has write permission here.
-6. `joe@bloggs.org` is given write access to the `/project2/newsite/docs/factsheet` document, making this the only document in this folder (and subfolders) that this user has write access to.
-7. Users in `IMS Org A/IMS Group` do not have any permissions on the `/project2/newsite/notes` folder, subfolders and documents. So users in this group will not be able to list this folder or see any of its documents or subfolders. So this reduces the permissions given to these users in line 4. Note that users in `IMS Org B/IMS Group 2` still have `read` permission here and also users that are in both will still have `read` permission as they are evaluated per group and the union of the results is taken. Also note that `joe@bloggs.org` `harry@bloggs.org` still have write permission to this path and its subpaths from line 2.
+4. Any user in `IMS Org A/IMS Group` or in `IMS Org B/IMS Group 2` has `read` access to `/project2/newsite` and it's subfolders and documents. Because the `.../+*` syntax is used these users also have rights to list the `/project2/newsite` folder itself. `joe@bloggs.org` and `harry@bloggs.org` already have `write` access to this folder and its subfolders. Even if they are in these IMS Org/Group the fact that they have `write` permission is not taken away as the write permission is granted on their email address.
+5. `joe@bloggs.org` is only given `read` access to subfolders and documents of `/project2/newsite/docs`. So this line takes away the `write` access from line 2 for these paths. Note that `harry@bloggs.org` still has `write` permission here.
+6. `joe@bloggs.org` is given `write` access to the `/project2/newsite/docs/factsheet` document, making this the only document in this folder (and subfolders) that this user has write access to.
+7. Users in `IMS Org A/IMS Group` do not have any permissions on the `/project2/newsite/notes` folder, subfolders and documents. So users in this group will not be able to list this folder or see any of its documents or subfolders. This reduces the permissions given to these users in line 4. Note that users in `IMS Org B/IMS Group 2` still have `read` permission here and also users that are in both will still have `read` permission as they are evaluated per group and the union of the results is taken. Also note that `joe@bloggs.org` `harry@bloggs.org` still have write permission to this path and its subpaths from line 2.
