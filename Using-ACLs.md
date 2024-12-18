@@ -6,7 +6,8 @@ Each folder and page in DA can have access control permissions. This allows an a
 
 ACLs are declared on the owner organisation level configuration in a sheet called `permissions`.
 
-<img width="1164" alt="Screenshot 2024-12-18 at 10 53 27" src="https://github.com/user-attachments/assets/a7c83571-d16e-4f01-93d1-083b118d2513" />
+<img width="1164" alt="Screenshot 2024-12-18 at 11 33 00" src="https://github.com/user-attachments/assets/187c0f57-4ad8-4258-a443-240cc567eb3c" />
+
 
 ## Actions
 
@@ -45,9 +46,16 @@ The _longest_ matching path for a requested resource is searched and the allowab
 Then all actions found are merged into a set and returned.
 
 As an example, let's assume that `harry@bloggs.org` is in `IMS Org A/IMS Group` and needs access to `/project2/newsite/food/monday`. The ACL lookup finds that `IMS Org A/IMS Group` has its longest path defined as `/project2/newsite/+*` with `read` permissions.
-The ACL lookup also finds that `harry@bloggs.org` has write to `/+*` which is the longest matching path for the email address. The resulting action set for the requested resource is `read` and `write`.
+The ACL lookup also finds that `harry@bloggs.org` has write permissions to `/+*` which is the longest matching path for the email address. The resulting action set for the requested resource is the combination of these: `read` and `write`.
 
 
 ## Example
 
 An an example let's walk through the above screenshot.
+
+Lines:
+ 
+2. Both `joe@bloggs.org` and `harry@bloggs.org` have `write` permissions to the root of the `MyOrg` organisation. Having `write` permission also means they have `read` permission. This means that they can list all projects and they can have full access to any project not further specified in the ACL sheet. If we assume there was a `/project3` then both have full `write` access to that.  
+3. `joe@bloggs.org` has its permissions taken away for the `/project1` project. As the `.../+*` syntax is used joe can also not list the contents of the `/project1` folder.
+4. Any user in `IMS Org A/IMS Group` or in `IMS Org B/IMS Group 2` has read access to `/project2/newsite` and it's subfolders and documents. Because the `.../+*` syntax is used these users also have rights to list the `/project2/newsite` folder itself. `joe@bloggs.org` and `harry@bloggs.org` already have `write` access to this folder and its subfolders. Even if they are in these IMS Org+Group the fact that they have `write` permission is not taken away as the write permission is granted on their email address.
+5. 
