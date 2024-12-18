@@ -28,11 +28,11 @@ The following syntax is supported for paths:
 * `/project/dir/document1` - matches this specific document (`document1`). In the above screenshot `joe@bloggs.org` is given write access to the `/project2/newsite/docs/factsheet` document
 * `/project/dir/sheet1.json` - matches this specific sheet (`sheet1`)
 * `/project/dir/img1.jpeg` - matches this specific image (`img1.jpeg`). Also applies to PDFs, videos, audio files, etc.
-* `/project/dir/subdir1` - matches this specific folder (`subdir1`)
+* `/project/dir/subdir1/` - matches this specific folder (`subdir1`)
 * `/project/dir/*` - matches all documents and folders _**under**_ `/project/dir` but does not match the `dir` folder itself. In the above screenshot `joe@bloggs.org` is given read access to all documents and folders under `/project2/newsite`
 * `/project/dir/+*` - matches all documents and folders under `/project/dir` including the `dir` folder itself. This effectively is the same as the previous item with the containing folder added. In the above screenshot users in the IMS group `IMS Org A/IMS Group` are given _no_ access to `/project2/newsite/notes` and its subfolders and documents.
 
-Note that the path syntax for both a folder and a document is identical. If it is necessary to distinguish between these, when there is a folder with the same name as a document, a document can also be addressed with its `.html` suffix: `/project/dir/document1.html`
+Note that there isn't any distinction between a folder and a document in how paths are evaluated. If it is necessary to distinguish between these, when there is a folder with the same name as a document, a document can also be addressed with its `.html` suffix: `/project/dir/document1.html`
 
 The order of the rows in the sheet is not important. At runtime the paths are sorted by length and for each group the longest matching path is used.
 
