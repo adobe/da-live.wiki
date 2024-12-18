@@ -44,10 +44,10 @@ To find a user's allowable actions the following process is used.
 
 For each of the user's matching groups:
 
-* email
-* IMS user ID
-* IMS Org name/IMS Group name
-* IMS Org ID/IMS Group ID
+* email - e.g. `joe@bloggs.com` note that using this form means that the user can be in any organisation, including their personal one
+* IMS user ID - something like `123456789ABCDEF@123457a7890.e`
+* IMS Org name/IMS Group name - e.g. `My Org/My Group 1`
+* IMS Org ID/IMS Group ID - e.g. `FEDCBA987654321/1234567`
 
 The _longest_ matching path for a requested resource is searched and the allowable actions are looked up. Once a matching path is found the searching stops for this group.
 
