@@ -21,6 +21,14 @@ Permissions are defined as actions on a per-path basis. Each path listed gives a
 
 Users/groups are specified in the `groups` column. This is a comma-separated list of user emails and/or IMS Org/IMS group tuples. The IMS IDs can also be used instead of the IMS descriptive name or email address.
 
+The following values are possible:
+
+* email - e.g. `joe@bloggs.com` note that using this form means that the user can be in any organisation, including their personal one
+* IMS user ID - something like `123456789ABCDEF@123457a7890.e`
+* IMS Org name/IMS Group name - e.g. `My Org/My Group 1`
+* IMS Org ID/IMS Group ID - e.g. `FEDCBA987654321/1234567`
+
+
 ## Path syntax
 
 The following syntax is supported for paths:
@@ -31,6 +39,7 @@ The following syntax is supported for paths:
 * `/project/dir/subdir1` - matches this specific folder (`subdir1`)
 * `/project/dir/*` - matches all documents and folders _**under**_ `/project/dir` but does not match the `dir` folder itself. In the above screenshot `joe@bloggs.org` is given read access to all documents and folders under `/project2/newsite`
 * `/project/dir/+*` - matches all documents and folders under `/project/dir` including the `dir` folder itself. This effectively is the same as the previous item with the containing folder added. In the above screenshot users in the IMS group `IMS Org A/IMS Group` are given _no_ access to `/project2/newsite/notes` and its subfolders and documents.
+* `CONFIG` - this special value governs the permissions for the owning organisation configuration.
 
 Note that there isn't any distinction between a folder and a document in how paths are evaluated. If it is necessary to distinguish between these, when there is a folder with the same name as a document, a document can also be addressed with its `.html` suffix: `/project/dir/document1.html`
 
@@ -42,14 +51,7 @@ Where 'documents' are mentioned above this means text documents, sheets and othe
 
 To find a user's allowable actions the following process is used.
 
-For each of the user's matching groups:
-
-* email - e.g. `joe@bloggs.com` note that using this form means that the user can be in any organisation, including their personal one
-* IMS user ID - something like `123456789ABCDEF@123457a7890.e`
-* IMS Org name/IMS Group name - e.g. `My Org/My Group 1`
-* IMS Org ID/IMS Group ID - e.g. `FEDCBA987654321/1234567`
-
-The _longest_ matching path for a requested resource is searched and the allowable actions are looked up. Once a matching path is found the searching stops for this group.
+For each of the user's matching groups, the _longest_ matching path for a requested resource is searched and the allowable actions are looked up. Once a matching path is found the searching stops for this group.
 
 Then all actions found are merged into a set and returned.
 
