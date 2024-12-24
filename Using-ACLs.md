@@ -33,7 +33,7 @@ The following values are possible:
 
 The following syntax is supported for paths:
 
-* `/project/dir/document1` or `/project/dir/document1.html` - matches this specific document (`document1`). In the above screenshot `joe@bloggs.org` is given write access to the `/project2/newsite/docs/factsheet` document
+* `/project/dir/document1` - matches this specific document (`document1`). In the above screenshot `joe@bloggs.org` is given write access to the `/project2/newsite/docs/factsheet` document
 * `/project/dir/sheet1.json` - matches this specific sheet (`sheet1`)
 * `/project/dir/img1.jpeg` - matches this specific image (`img1.jpeg`). Also applies to PDFs, videos, audio files, etc.
 * `/project/dir/subdir1` or `/project/dir/subdir1/` - matches this specific folder (`subdir1`)
