@@ -19,7 +19,7 @@ Permissions are defined as actions on a per-path basis. Each path listed gives a
 
 ## Groups
 
-Users/groups are specified in the `groups` column. This is a comma-separated list of user emails and/or IMS Org/IMS group tuples. The IMS IDs can also be used instead of the IMS descriptive name or email address.
+Users/groups are specified in the `groups` column. This is a comma-separated list of user emails/IDs and/or IMS Org/IMS group tuples. The IMS IDs can also be used instead of the IMS descriptive name or email address.
 
 The following values are possible:
 
@@ -28,6 +28,7 @@ The following values are possible:
 * IMS Org name/IMS Group name - e.g. `My Org/My Group 1`
 * IMS Org ID/IMS Group ID - e.g. `FEDCBA987654321/1234567`
 
+It's also possible to combine IMS names and IDs, for example using an IMS Org ID with an IMS Group Name: `FEDCBA987654321/My Group 1`.
 
 ## Path syntax
 
@@ -37,8 +38,8 @@ The following syntax is supported for paths:
 * `/project/dir/sheet1.json` - matches this specific sheet (`sheet1`)
 * `/project/dir/img1.jpeg` - matches this specific image (`img1.jpeg`). Also applies to PDFs, videos, audio files, etc.
 * `/project/dir/subdir1` or `/project/dir/subdir1/` - matches this specific folder (`subdir1`)
-* `/project/dir/*` - matches all documents and folders _**under**_ `/project/dir` but does not match the `dir` folder itself. In the above screenshot `joe@bloggs.org` is given read access to all documents and folders under `/project2/newsite`
-* `/project/dir/+*` - matches all documents and folders under `/project/dir` including the `dir` folder itself. This effectively is the same as the previous item with the containing folder added. In the above screenshot users in the IMS group `IMS Org A/IMS Group` are given _no_ access to `/project2/newsite/notes` and its subfolders and documents.
+* `/project/dir/*` - matches all documents and folders _**under**_ `/project/dir` but does not match the `dir` folder itself. In the above screenshot `joe@bloggs.org` is given read access to all documents and folders under `/project2/newsite/docs`
+* `/project/dir/+*` or `/project/dir/ + *` - matches all documents and folders under `/project/dir` including the `dir` folder itself. This effectively is the same as the previous item with the containing folder added. In the above screenshot users in the IMS group `IMS Org A/IMS Group` are given _no_ access to `/project2/newsite/notes` and its subfolders and documents.
 * `CONFIG` - this special value governs the permissions for the owning organisation configuration.
 
 Note that there isn't any distinction between a folder and a document in how paths are evaluated. If it is necessary to distinguish between these, when there is a folder with the same name as a document, a document can also be addressed with its `.html` suffix: `/project/dir/document1.html`
@@ -56,7 +57,7 @@ For each of the user's matching groups, the _longest_ matching path for a reques
 Then all actions found are merged into a set and returned.
 
 As an example, let's assume that `harry@bloggs.org` is in `IMS Org A/IMS Group` and needs access to `/project2/newsite/food/monday`. The ACL lookup finds that `IMS Org A/IMS Group` has its longest path defined as `/project2/newsite/+*` with `read` permissions.
-The ACL lookup also finds that `harry@bloggs.org` has write permissions to `/+*` which is the longest matching path for the email address. The resulting action set for the requested resource is the combination of these: `read` and `write`.
+The ACL lookup also finds that `harry@bloggs.org` has write permissions to `/+*` which is the longest matching path for the email address. The resulting action set for the requested resource is the union of these: `read` and `write`.
 
 
 ## Example
