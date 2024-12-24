@@ -33,10 +33,10 @@ The following values are possible:
 
 The following syntax is supported for paths:
 
-* `/project/dir/document1` - matches this specific document (`document1`). In the above screenshot `joe@bloggs.org` is given write access to the `/project2/newsite/docs/factsheet` document
+* `/project/dir/document1` or `/project/dir/document1.html` - matches this specific document (`document1`). In the above screenshot `joe@bloggs.org` is given write access to the `/project2/newsite/docs/factsheet` document
 * `/project/dir/sheet1.json` - matches this specific sheet (`sheet1`)
 * `/project/dir/img1.jpeg` - matches this specific image (`img1.jpeg`). Also applies to PDFs, videos, audio files, etc.
-* `/project/dir/subdir1` - matches this specific folder (`subdir1`)
+* `/project/dir/subdir1` or `/project/dir/subdir1/` - matches this specific folder (`subdir1`)
 * `/project/dir/*` - matches all documents and folders _**under**_ `/project/dir` but does not match the `dir` folder itself. In the above screenshot `joe@bloggs.org` is given read access to all documents and folders under `/project2/newsite`
 * `/project/dir/+*` - matches all documents and folders under `/project/dir` including the `dir` folder itself. This effectively is the same as the previous item with the containing folder added. In the above screenshot users in the IMS group `IMS Org A/IMS Group` are given _no_ access to `/project2/newsite/notes` and its subfolders and documents.
 * `CONFIG` - this special value governs the permissions for the owning organisation configuration.
