@@ -41,6 +41,7 @@ The following syntax is supported for paths:
 * `/project/dir/*` - matches all documents and folders _**under**_ `/project/dir` but does not match the `dir` folder itself. In the above screenshot `joe@bloggs.org` is given read access to all documents and folders under `/project2/newsite/docs`
 * `/project/dir/+*` or `/project/dir/ + *` - matches all documents and folders under `/project/dir` including the `dir` folder itself. This effectively is the same as the previous item with the containing folder added. In the above screenshot users in the IMS group `IMS Org A/IMS Group` are given _no_ access to `/project2/newsite/notes` and its subfolders and documents.
 * `CONFIG` - this special value governs the permissions for the owning organisation configuration.
+* `ACLTRACE` - this special permission can be (temporarily) given to a user to provide tracing information about the ACL matching. The tracing information is returned in the `X-da-acltrace` header on (HEAD/GET) requests for da-admin.
 
 Note that there isn't any distinction between a folder and a document in how paths are evaluated. If it is necessary to distinguish between these, when there is a folder with the same name as a document, a document can also be addressed with its `.html` suffix: `/project/dir/document1.html`
 
