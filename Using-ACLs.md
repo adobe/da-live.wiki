@@ -62,7 +62,7 @@ The ACL lookup also finds that `harry@bloggs.org` has write permissions to `/+*`
 
 ## Getting Started
 
-As a starter organisation-level config sheet you should _**ALWAYS**_ include the config permission in the sheet to give yourself config
+When starting an organisation-level config sheet you should _**ALWAYS**_ include the config permission in the sheet to give yourself config
 editing rights. _**Otherwise you could lock yourself and others out of the site!**_
 
 You can start with copying this table and pasting it in the config sheet:
