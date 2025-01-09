@@ -60,6 +60,15 @@ Then all actions found are merged into a set and returned.
 As an example, let's assume that `harry@bloggs.org` is in `IMS Org A/IMS Group` and needs access to `/project2/newsite/food/monday`. The ACL lookup finds that `IMS Org A/IMS Group` has its longest path defined as `/project2/newsite/+*` with `read` permissions.
 The ACL lookup also finds that `harry@bloggs.org` has write permissions to `/+*` which is the longest matching path for the email address. The resulting action set for the requested resource is the union of these: `read` and `write`.
 
+## Getting Started
+
+As a starter organisation-level config sheet you should _**ALWAYS**_ include the config permission in the sheet to give yourself config
+editing rights. _**Otherwise you could lock yourself and others out of the site!**_
+
+| path | groups | actions |
+| --- | --- | --- |
+| CONFIG | myuser@email.com | write | 
+
 
 ## Example
 
