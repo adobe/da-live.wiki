@@ -65,9 +65,14 @@ The ACL lookup also finds that `harry@bloggs.org` has write permissions to `/+*`
 As a starter organisation-level config sheet you should _**ALWAYS**_ include the config permission in the sheet to give yourself config
 editing rights. _**Otherwise you could lock yourself and others out of the site!**_
 
+You can start with copying this table and pasting it in the config sheet:
+
 | path | groups | actions |
 | --- | --- | --- |
 | CONFIG | myuser@email.com | write | 
+
+So that it looks like this with your email address:
+<img width="736" alt="Screenshot 2025-01-09 at 16 15 44" src="https://github.com/user-attachments/assets/2da09501-dc70-4838-9916-2b4f72a4bf27" />
 
 
 ## Example
