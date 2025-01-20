@@ -6,7 +6,7 @@ Each folder and document in DA can have Access Control definitions. This allows 
 
 ACLs are declared on the owning organisation level configuration in a sheet called `permissions`. For example:
 
-<img width="1164" alt="config" src="https://github.com/user-attachments/assets/10fd4773-c123-4b19-b008-9a8f3d80fe33" />
+<img width="1195" alt="Screenshot 2025-01-20 at 16 12 09" src="https://github.com/user-attachments/assets/835cf478-5aac-421b-b555-9c81bc6f7f9f" />
 
 
 ## Actions
