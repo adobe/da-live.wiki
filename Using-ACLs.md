@@ -24,7 +24,6 @@ Users/groups are specified in the `groups` column. This is a comma-separated lis
 The following values are possible:
 
 * email - e.g. `joe@bloggs.com` note that using this form means that the user can be in any organisation, including their personal one
-* IMS user ID - something like `123456789ABCDEF@123457a7890.e`
 * IMS Org ID - e.g. `FEDCBA987654321`
 * IMS Org ID/IMS Group name - e.g. `FEDCBA987654321/My Group 1`
 * IMS Org ID/email - e.g. `FEDCBA987654321/joe@bloggs.com`
