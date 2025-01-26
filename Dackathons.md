@@ -10,18 +10,21 @@ Given the state of Document Authoring and the non-existent budget we have, DA ho
 ## Oakley, Utah - June 16th - June 20th
 ![dackathon-80](https://github.com/user-attachments/assets/8ff494e5-4c40-4c60-935a-d4ea8556855c)
 
+### About the location
+Nestled in the beautiful mountains of Utah is a small valley called Weber Canyon. There is close access to a lake, rivers, and plenty of trails to help you contemplate that next big breakthrough. There is lodging 10-15 minutes away (driving) in the towns Kamas and Oakley. You're encouraged to rent a car or carpool with your fellow dackathoners.
+
 ### Topics / Tracks
 * AI Strategy (realistic, pipe dream, etc.)
+* Reliability / on-call / operations
 * Security
 * Commerce
 * Localization
-* Admin Performance
-* UI
 
 ### Attendees
 * [@auniverseaway](https://github.com/auniverseaway)
 
 ## Basel, Switzerland - December 2nd - 6th
+![dackathon-1-80](https://github.com/user-attachments/assets/d6a8303d-3eac-44d7-b754-3e5a2c1f713f)
 
 ### Intro
 This is an un-official hackathon with no budget. Several team members will be in town the following week for the Helix Workshop and we are doing a small gathering the week before in the Basel office. Exact days have not been determined.
