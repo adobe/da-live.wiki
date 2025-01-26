@@ -1,3 +1,28 @@
+## Intro
+Given the state of Document Authoring and the non-existent budget we have, DA hosts a limited number of invite-only hackathons (we call them Dackathons). We have a few over-arching goals:
+
+1. Have the team connect in-person
+2. Discuss big picture topics.
+3. Tackle projects that have been put off.
+4. Improve documentation.
+5. Ship a few fun nice to have items.
+
+## Oakley, Utah - June 16th - June 20th
+![dackathon-80](https://github.com/user-attachments/assets/8ff494e5-4c40-4c60-935a-d4ea8556855c)
+
+### Topics / Tracks
+* AI Strategy (realistic, pipe dream, etc.)
+* Security
+* Commerce
+* Localization
+* Admin Performance
+* UI
+
+### Attendees
+* [@auniverseaway](https://github.com/auniverseaway)
+
+## Basel, Switzerland - December 2nd - 6th
+
 ### Intro
 This is an un-official hackathon with no budget. Several team members will be in town the following week for the Helix Workshop and we are doing a small gathering the week before in the Basel office. Exact days have not been determined.
 
