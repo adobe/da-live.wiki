@@ -73,6 +73,7 @@ export default class DaTagSelector extends LitElement {
     const newText = ...
 
     this.actions.sendText(newText); // Put the text at the cursor in the doc
+    this.actions.sendHtml(newHtml); // Put the HTML at the cursor in the doc
     this.actions.closeLibrary();    // Optional, this will close the plugin widget
   }
 ```
@@ -81,14 +82,18 @@ export default class DaTagSelector extends LitElement {
 #### Optional: /tools/sidekick/config.json
 If you wish to create a **library plugin**, you will need to add a plugin entry in your sidekick config.json.
 
-```json
+```js
 "plugins": [
     {
-      "id": "tags",
-      "title": "Tag Browser",
-      "environments": ["da-edit"],
-      "path": "/tools/tags.html"
-    }
+        "id": "da-rollout",
+        "title": "Rollout",
+        "environments": ["edit"], // Ensures Helix will accept this plugin in config bus
+        "daLibrary": true,        // Signals DA to use this plugin
+        "experience": "dialog",   // Optional - Specify if you want a medium size dialog.
+        "includePaths": ["DA"],   // Optional - Use if project could be opened in SharePoint / Google Drive
+        "icon": "https://{{URL}}.png", // Must be PNG due to CORs restrictions
+        "url": "https://da.live/nx/public/plugins/rollout.html"
+      }
 ]
 ```
 
