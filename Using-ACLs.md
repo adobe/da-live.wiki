@@ -73,6 +73,16 @@ You can start with copying this table and pasting it in the config sheet:
 So that it looks like this with your email address:
 <img width="736" alt="Screenshot 2025-01-09 at 16 15 44" src="https://github.com/user-attachments/assets/2da09501-dc70-4838-9916-2b4f72a4bf27" />
 
+## For developers
+DA provides a few affordances to convey the permissions for a given resource.
+
+* `401` Response Status - The user is anonymous and does not have access to the resource.
+* `403` Response Status - The user is logged in and does not have access to the resource.
+* `x-da-actions` Response Header - A hint to convey the read and write permissions of a resource.
+    * Example: `/da-bacom/customer-success-stories.html=read` (read)
+    * Example: `/da-bacom/drafts/cmillar/testing123.html=read,write` (read / write)
+* `x-da-child-actions` Response Header - A hint to convey the read and write permissions of a folders children. Only exposed in the list API.
+
 
 ## Example
 
