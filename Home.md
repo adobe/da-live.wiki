@@ -1,7 +1,7 @@
 # One Page
 
 ## Intro
-Document Authoring is the fastest CMS on the planet. It marries the simplicity of document-based authoring  with the power of Adobe Experience Manager.
+Document Authoring is the fastest CMS on the planet. It marries the simplicity of document-based authoring with the power of Adobe Experience Manager.
 
 ## Abstract
 Document Authoring is an early-access technology preview from Adobe. It provides a fully integrated and authenticated document-based authoring experience for common tasks that are hyper-specific to web content management (WCMS) needs.
