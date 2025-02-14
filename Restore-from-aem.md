@@ -22,12 +22,58 @@ curl  -X POST \
     ]
 }'
 ```
-This will return a response with a "details" property:
+
+This will return a response with a "self" property:
 ```json
-
+{
+  "messageId": "87ad2401-b961-417c-84ed-dfd27ec208c0",
+  "job": {
+    "topic": "status",
+    "name": "job-2025-02-14-18-07-24-d8d34679",
+  },
+  "links": {
+    "list": "https://admin.hlx.page/job/geometrixx/outdoors/main/status",
+    "self": "https://admin.hlx.page/job/geometrixx/outdoors/main/status/job-2025-02-14-18-07-24-d8d34679"
+  }
+}
 ```
+Send another request with the "self" URL and add `/details` at the end:
+```bash
+curl  -X GET \
+  'https://admin.hlx.page/job/geometrixx/outdoors/main/status/job-2025-02-14-18-07-24-d8d34679/details' \
+  --header 'Accept: */*'
+```
+It will return all docs, sheets, media, and redirects that are live on your site:
+```json
+{
+  "topic": "status",
+  "name": "job-2025-02-14-18-07-24-d8d34679",
+  "state": "stopped",
+  "createTime": "2025-02-14T18:07:24.178Z",
+  "data": {
+    "paths": [
+      {
+        "prefix": "/"
+      }
+    ],
+    "pathsOnly": true,
+    "select": [
+      "preview"
+    ],
+    "phase": "completed",
+    "resources": {
+      "preview": [
+        "/.da/config.json",
+        "/home",
+        "......."
+      ]
+    }
+  }
+}
+```
+Once you have the list (in the preview array above), you can prefix the paths with your fully qualified aem.page domain. This is your list you will plug into the DA import app.
 
+## 2. Import into DA.
+Use https://da.live/apps/import to import your pages. If you do not have CORs headers, you can use a browser extension to temporarily disable CORs for your site.
 
-
-
-## 2. 
+<img width="600" alt="Screenshot 2025-02-14 at 10 14 38 AM" src="https://github.com/user-attachments/assets/e86f77e9-48b1-4fb9-8c6c-9a68f73910b0" />
