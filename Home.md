@@ -12,6 +12,13 @@ While Microsoft SharePoint and Google Drive solve many content management needs 
 
 <img width="500" alt="Screenshot 2023-11-28 at 10 13 48 PM" src="https://github.com/auniverseaway/dac/assets/1972095/1891070f-c0ce-4610-bdce-94ae2336a74e">
 
+## Document Authoring Goals
+1. **Fast and reliable APIs** - At least 1000 docs per minute. Engineered on the edge for high availability.
+2. **Adobe-grade author experience** - Collaborative. Spectrum 2. Vertically integrated Adobe identity.  
+3. **100% native Edge Delivery format** - Mix and match with existing content providers like SharePoint and Google Drive. Zero code changes for delivery.
+4. **Business-class features** - Bulk tooling, healthcare-grade versioning, detailed audit logs.  
+5. **Rich integration with AEM as a Cloud Service** - Leverage the best asset and taxonomy manager in the world.
+
 ## Document Authoring is
 
 1. An API to store docs, sheets, and media at scale.
