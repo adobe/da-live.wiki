@@ -5,10 +5,10 @@ Upgrading a site from SharePoint or Google Drive is a low complexity task. Despi
 1. Adobe Identity (aka IMS) is used to log into DA.
 2. Your Adobe identity ID (not email) is used if you want to turn on any Edge Delivery authentication (lock down preview, etc.)
 3. There is a small code snippet to add to scripts.js to enable DA's live preview.
-4. There are two properties to add to Sidekick to enable DA edit.
 5. Most project's 404.html file needs a small change for live preview.
+4. There are two properties to add to Sidekick to enable edit from aem.page.
 6. Turning on AEM Assets requires an AEMaaCS instance.
-7. There is one known difference in rendered HTML between Markup (DA, UE, etc.) and Google Drive / SharePoint. This surfaces in nested lists when a paragraph is added. This usually surfaces in header navigations, but you may find this elsewhere.
+7. There is one known difference in rendered HTML between Markup (DA, UE, etc.) and Google Drive / SharePoint. It's in nested lists when an extra paragraph tag is added. This usually surfaces in header navigations, but you may find this elsewhere.
 8. There are several differences in media publishing support. These are documented in our business practitioner guide.
 9. DA has configs (settings icon in breadcrumb) and Edge Delivery has configs (config bus or `.helix/config`). They both have different use cases.
     1. DA Config - Used for DA permissions and DA feature flagging (UE, AEM Assets, etc.)
