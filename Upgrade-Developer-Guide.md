@@ -41,6 +41,7 @@ This is an immediately-invoked function expression (IIFE) that will load `daprev
 This is a legacy value that prevents external scripts from loading.
 
 **Note:** It may be confusing at first, but DA's live preview uses `aem.live` as the target domain of the live preview.
+
 **Why DA live preview uses `aem.live`:**
 
 1. The live preview is a reflection of what the page looks like when it will go live. If you have un-published fragments, you will see them as un-published in your preview. You gnav contents are a reflection of your live page, inherited metadata is a reflection of live, etc.
