@@ -14,7 +14,9 @@ Upgrading a site from SharePoint or Google Drive is a low complexity task. Despi
     1. DA Config - Used for DA permissions and DA feature flagging (UE, AEM Assets, etc.)
     2. Edge Delivery Config - Used for CDN info, preview and publish permissions, api keys, etc. 
 
-We have an end to end upgrade guide for business practitioners here: https://da.live/docs/administration/upgrade
+### Additional resources
+1. We have an end to end upgrade guide for business practitioners here: https://da.live/docs/administration/upgrade
+2. We have a guide on how to import content: https://github.com/adobe/da-live/wiki/Restore-from-aem
 
 ## Live preview
 
