@@ -9,7 +9,7 @@ Upgrading a site from SharePoint or Google Drive is a low complexity task. Despi
 5. Most project's 404.html file needs a small change for live preview.
 6. Turning on AEM Assets requires an AEMaaCS instance.
 7. There is one known difference in rendered HTML between Markup (DA, UE, etc.) and Google Drive / SharePoint. This surfaces in nested lists when a paragraph is added. This usually surfaces in header navigations, but you may find this elsewhere.
-8. There are several differences media support. These are documented in our business practitioner guide.
+8. There are several differences in media publishing support. These are documented in our business practitioner guide.
 9. DA has configs (settings icon in breadcrumb) and Edge Delivery has configs (config bus or `.helix/config`). They both have different use cases.
     1. DA Config - Used for DA permissions and DA feature flagging (UE, AEM Assets, etc.)
     2. Edge Delivery Config - Used for CDN info, preview and publish permissions, api keys, etc. 
