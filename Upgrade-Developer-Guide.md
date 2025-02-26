@@ -2,21 +2,22 @@
 Upgrading a site from SharePoint or Google Drive is a low complexity task. Despite being low in complexity, there are differences to know about and features to enable on the DA side.
 
 ### High level things to know
-1. Adobe Identity (aka IMS) is used to log into DA.
-2. Your Adobe identity ID (not email) is used if you want to turn on any Edge Delivery authentication (lock down preview, etc.)
-3. There is a small code snippet to add to scripts.js to enable DA's live preview.
-5. Most project's 404.html file needs a small change for live preview.
-4. There are two properties to add to Sidekick to enable edit from aem.page.
-6. Turning on AEM Assets requires an AEMaaCS instance.
-7. There is one known difference in rendered HTML between Markup (DA, UE, etc.) and Google Drive / SharePoint. It's in nested lists when an extra paragraph tag is added. This usually surfaces in header navigations, but you may find this elsewhere.
-8. There are several differences in media publishing support. These are documented in our business practitioner guide.
-9. DA has configs (settings icon in breadcrumb) and Edge Delivery has configs (config bus or `.helix/config`). They both have different use cases.
+1. **Protecting content** - By default, your content is public. When you turn on permissions, you will use Adobe Identity (aka IMS) to login.
+2. **Protecting publishing** - Your Adobe identity ID (not email) is used if you want to turn on any Edge Delivery authentication.
+3. **Live Preview** - There is a small code snippet to add to scripts.js to enable DA's live preview.
+5. **Live Preview** - Most project's 404.html file needs a small change for live preview.
+4. **Sidekick** - There are two properties to add to Sidekick to enable edit from aem.page.
+6. **Assets** - Turning on AEM Assets requires an AEMaaCS instance.
+7. **Delivery** - There is one known difference in rendered HTML between Markup (DA, UE, etc.) and Google Drive / SharePoint. It's in nested lists when an extra paragraph tag is added. This usually surfaces in header navigations, but you may find this elsewhere.
+8. **Delivery** - There are several differences in media publishing support. These are documented in our business practitioner guide.
+9. **Configurations** - DA has configs (settings icon in breadcrumb) and Edge Delivery has configs (config bus or `.helix/config`). They both have different use cases.
     1. DA Config - Used for DA permissions and DA feature flagging (UE, AEM Assets, etc.)
     2. Edge Delivery Config - Used for CDN info, preview and publish permissions, api keys, etc. 
 
 ### Additional resources
 1. We have an end to end upgrade guide for business practitioners here: https://da.live/docs/administration/upgrade
 2. We have a guide on how to import content: https://github.com/adobe/da-live/wiki/Restore-from-aem
+3. We have a guide on setting up permissions: https://da.live/docs/administration/permissions
 
 ## Live preview
 
