@@ -60,10 +60,11 @@ After much research, the Dark Alley POC is done. We are in the midst of several 
 
 1. POC - Done
 2. Pilot - Done
-3. Collect pilot feedback & iterate - in progress
-4. Security, privacy, etc. review. - in progress
+3. First customer - Done
+4. First non adobe.com customer - Done
+4. Security, privacy, on-call, etc. review. - ongoing
 5. Customer #2 / #3 / #4. - in progress
 
-## Research
+## Previous research
 1. What type of content repository? ~Filesystem~, ~Sling / AEM~, ~MongoDB~, ~Azure Blob Storage~, S3-compatible storage.
 2. What editor? ~CKEditor~, ~WYSIWYGHTML~, ~TinyMCE~, ProseMirror. - A relatively sane API with a lot of prior art, examples, plugins, collaborative features, comments, etc. You just have to build it all. Maybe most importantly is the UX is 100% customizable to provide an experience Adobe customers expect.
