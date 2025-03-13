@@ -2,8 +2,8 @@
 Upgrading a site from SharePoint or Google Drive is a low complexity task. Despite being low in complexity, there are differences to know about and features to enable on the DA side.
 
 ### High level things to know
-1. **Protecting content** - By default, your content is public. When you turn on permissions, you will use Adobe Identity (aka IMS) to login.
-2. **Protecting publishing** - Your Adobe identity ID (not email) is used if you want to turn on any Edge Delivery authentication.
+1. **Protecting content** - By default, your content is public. When you turn on permissions, you will use Adobe Identity (aka IMS) to login. This is set in the DA config (breadcrumb > org > settings icon) - Full docs here: https://da.live/docs/administration/permissions
+2. **Protecting publishing** - Your Adobe identity ID (not email) is used if you want to turn on any Edge Delivery authentication. This is set in the Helix config (`/.helix/config`) or Config Bus config.
 3. **Live Preview** - There is a small code snippet to add to scripts.js to enable DA's live preview.
 5. **Live Preview** - Most project's 404.html file needs a small change for live preview.
 4. **Sidekick** - There are two properties to add to Sidekick to enable edit from aem.page.
