@@ -36,14 +36,6 @@ The SDK is based on the secure [PostMessage](https://developer.mozilla.org/en-US
 </html>
 ```
 
-##### Optional / Experimental: Add Super Lite components
-If you wish to get some OOTB styling, you can add the following in your html head:
-
-```
-<style>body { display: none; }</style>
-<script src="https://da.live/nx/public/sl/components.js" type="module"></script>
-```
-
 #### /tools/tags/tags.js
 ```js
 // Import SDK
