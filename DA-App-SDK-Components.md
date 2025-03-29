@@ -1,4 +1,4 @@
-DA provides a way to add Adobe styles to your applications and plugins. These styles should look and feel familiar to anyone who has looked at Adobe's Spectrum 2 design system.
+DA provides a way to add Adobe styles to your applications and plugins.
 
 ## Available components
 1. `sl-input` - Used for text, number, date, and range inputs.
