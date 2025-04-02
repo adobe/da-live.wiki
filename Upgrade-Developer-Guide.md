@@ -11,9 +11,10 @@ Upgrading a site from SharePoint or Google Drive is a low complexity task. Despi
 7. **Delivery** - There is one known difference in rendered HTML between Markup (DA, UE, etc.) and Google Drive / SharePoint. It's in nested lists when an extra paragraph tag is added. This usually surfaces in header navigations, but you may find this elsewhere.
 8. **Delivery** - There are several differences in media publishing support. These are documented in our business practitioner guide.
 9. **Query index / Sitemap** - You no longer need to maintain a sheet for query indexes and sitemaps. These are now kept internal to Helix.
-9. **Configurations** - DA has configs (settings icon in breadcrumb) and Edge Delivery has configs (config bus or `.helix/config`). They both have different use cases.
+10. **Configurations** - DA has configs (settings icon in breadcrumb) and Edge Delivery has configs (config bus or `.helix/config`). They both have different use cases.
     1. DA Config - Used for DA permissions and DA feature flagging (UE, AEM Assets, etc.)
     2. Edge Delivery Config - Used for CDN info, preview and publish permissions, api keys, etc. 
+11. **Spreadsheets** - DA's sheet editor is not meant to be an Excel replacement. It's good for about 5,000 rows (YMMV). If you believe your project has complex sheet needs: conditional formatting, formulas, a lot of data, please use Edge Delivery's content overlay feature. More on this below.
 
 ### Additional resources
 1. We have an end to end upgrade guide for business practitioners here: https://da.live/docs/administration/upgrade
@@ -73,3 +74,20 @@ For security reasons, email addresses are not exposed in IMS JWTs. As a result, 
 
 ### Overlay Identity
 If your project is using DA as an overlay on top of SharePoint or Google Drive, Sidekick and Helix Admin will default to the original IdP associated with Microsoft or Google. As a result, you may need to keep IMS identities and email addresses in your helix config for preview and publish permissions. We know this is not ideal.
+
+
+## Content overlay
+Below is the Config Bus content object you can use to overlay SharePoint / Google Drive with DA. This will allow you to seamlessly blend Excel sheets with your DA data.
+
+```json
+"content": {
+    "source": {
+      "url": "https://adobe.sharepoint.com/:f:/r/sites/adobecom/DA%20Docs/da-bacom",
+      "type": "onedrive"
+    },
+    "overlay": {
+      "type": "markup",
+      "url": "https://content.da.live/adobecom/da-bacom/"
+    }
+  }
+```
