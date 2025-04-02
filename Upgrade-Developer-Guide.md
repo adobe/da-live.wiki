@@ -72,10 +72,6 @@ DA uses IMS top to bottom for identity. If you are a part of an organization, yo
 ### Protecting preview and publish access
 For security reasons, email addresses are not exposed in IMS JWTs. As a result, Edge Delivery Services uses the IMS user ID to gate previewing and publishing content. This can feel a little foreign to people who have used email addresses or email wildcards in the past. To get your user ID, DA provides this information in the user profile dropdown in the top right of any DA view. Simply copy it and use it where you would normally place an email address in `.helix/config`.
 
-### Overlay Identity
-If your project is using DA as an overlay on top of SharePoint or Google Drive, Sidekick and Helix Admin will default to the original IdP associated with Microsoft or Google. As a result, you may need to keep IMS identities and email addresses in your helix config for preview and publish permissions. We know this is not ideal.
-
-
 ## Content overlay
 Below is the Config Bus content object you can use to overlay SharePoint / Google Drive with DA. This will allow you to seamlessly blend Excel sheets with your DA data.
 
