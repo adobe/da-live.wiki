@@ -67,3 +67,50 @@ We believe there's a lot of different use cases to cover, and DA is only one pat
 
 ### What started this?
 While many projects can benefit from the approachability of known content management systems, other projects can benefit from the tools and technologies provided by the Adobe Experience Cloud ecosystem. DA was built to provide a familiar document authoring interface and pair it with content management APIs backed by Adobe services.
+
+### Does DA plan to have approval workflows similar to what AEM Author provides?
+Our current approval workflows are solved via AEM Snapshots. We hope to expand to more complex use cases (notifications, multi-step, etc.) via Workfront, but we are waiting on a customer to need this before building anything.
+
+### Any reason to still go with XWalk over DA, especially as it relates to customers with MSM requirements?
+XWalk is still the most stable expression of Universal Editor. It is also the only path that allows you to bring existing AEM code to parts of the Edge Delivery stack.
+
+If you only need in-context authoring (Universal Editor) and not the benefits of JCR, we recommend AB + DA + UE.
+
+On the MSM topic: AB + DA is currently the only path to support "MSM-like" features natively. AB + UE does not support this, yet. So, if you want guided authoring + MSM, XWalk is the better path. If you want document-based authoring + MSM, AB + DA is the best path. 
+
+#### In bullet point form:
+
+* Bring existing Java stack but deliver through Edge Delivery = XWalk
+* MSM + in-context authoring = XWalk
+* Most stable version of in-context authoring = XWalk
+* da.live for everything else.
+
+### For spreadsheets that use Excel formulas (e.g. AEM Forms), is it still recommended to use Sharepoint/Google for this specific use case?
+If you have complex sheet needs (formulas, conditional formatting, more than 5,000 rows), we recommend a content overlay architecture. You can link out to your complex sheets in DA for a seamless experience. https://da.live > browse > New > Link
+
+```json
+"content": {
+  "source": {
+    "url": "https://geometrixx.sharepoint.com/:f:/r/sites/outdoors/docs/website",
+    "type": "onedrive"
+  },
+  "overlay": {
+    "type": "markup",
+    "url": "https://content.da.live/geometrixx/outdoors/"
+  }
+}
+```
+
+If you have forms needs, you are encouraged to get off the deprecated "Helix 4" Forms solution and use something else instead.
+
+### For customers with an 6.5 AMS license that are considering EDS + DA, can they still use the Assets Selector that points to their 6.5 instance?
+There is research being done on this topic for a customer. We will update this when we have more to share.
+
+### What translation providers do you support?
+As of now, the only publicly available translation providers we support are: Google Translate & Smartling. We know the documentation is extremely light on this topic. If you have specific needs (including a different provider), please get in touch.
+
+### Is there any documentation around configuring blocks component-model.json in the UE, specifically for DA?
+You are encouraged to look at our reference implementation here: https://github.com/aemsites/da-block-collection
+
+### I believe I found a bug with DA, can I open a Github issue for it (as well as a PR fix)?
+Yes! https://da.live/ideas
