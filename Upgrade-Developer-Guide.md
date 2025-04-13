@@ -54,7 +54,7 @@ This is a legacy value that prevents external scripts from loading.
 3. Content injection - DA pushes the content from your editor into the live preview after 500ms of in-activity. Even if the page does not exist, DA will push the content into a shell 404 page and you will get a proper preview.
 
 ## Enable Sidekick edit
-Place the following in your Config Bus Sidekick config or `tools/sidekick/config.json`:
+Place the following in your Sidekick config (config bus or file based):
 ```json
 {
   "project": "DA Block Collection",
