@@ -46,6 +46,7 @@ import './tag-browser.js';
 
 (async function init() {
   const { context, token, actions } = await DA_SDK;
+  // Below is all optional, but gives an idea of what can be done.
   const tagBrowser = document.createElement('da-tag-browser');
   tagBrowser.project = context.repo;
   tagBrowser.token = token;
@@ -54,7 +55,7 @@ import './tag-browser.js';
 }());
 ```
 
-#### /tools/tags/tagbrowser.js
+#### /tools/tags/tagbrowser.js (optional)
 ```js
 import { LitElement } from 'https://da.live/deps/lit/lit-all.min.js';
 
