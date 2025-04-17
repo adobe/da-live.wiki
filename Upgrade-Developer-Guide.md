@@ -10,7 +10,8 @@ Upgrading a site from SharePoint or Google Drive is a low complexity task. Despi
 6. **Assets** - Turning on AEM Assets requires an AEMaaCS instance.
 7. **Delivery** - There is one known difference in rendered HTML between Markup (DA, UE, etc.) and Google Drive / SharePoint. It's in nested lists when an extra paragraph tag is added. This usually surfaces in header navigations, but you may find this elsewhere.
 8. **Delivery** - There are several differences in media publishing support. These are documented in our business practitioner guide.
-9. **Query index / Sitemap** - You no longer need to maintain a sheet for query indexes and sitemaps. These are now kept internal to Helix.
+9. **Query index / Sitemap** - You no longer need to maintain a sheet for query indexes and sitemaps. These are now kept internal to Helix. You turn on your query indexes using a `helix-query.yaml` file (or in config bus yaml) [YAML index docs](https://www.aem.live/docs/indexing-reference).
+    1. Note: Indexes that are not sheet based (ie. DA / XWalk / etc.) will be strongly typed. If you have code that expects strings for things like arrays, do know this difference.
 10. **Configurations** - DA has configs (settings icon in breadcrumb) and Edge Delivery has configs (config bus or `.helix/config`). They both have different use cases.
     1. DA Config - Used for DA permissions and DA feature flagging (UE, AEM Assets, etc.)
     2. Edge Delivery Config - Used for CDN info, preview and publish permissions, api keys, etc. 
