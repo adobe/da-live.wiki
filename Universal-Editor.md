@@ -12,7 +12,7 @@ Universal Editor is supported on Author Bus via Adobe's Early Access Technology 
 **Note:** [da-block-collection](https://github.com/aemsites/da-block-collection) already comes with all UE instrumentation baked in. If you want to get a sense of how much effort it is to add to your own project, please see the original UE [pull request here](https://github.com/aemsites/da-block-collection/pull/7).
 
 ## Setup
-Add the editor path to your DA org config:
+Add the editor path to your DA org data config (https://da.live/config#/{{name-of-org}}/:
 ```
 key          | value
 editor.path  | /site/path/to/content=https://experience.adobe.com/#/@adobecomdx/aem/editor/canvas/main--da-block-collection--aemsites.ue.da.live
