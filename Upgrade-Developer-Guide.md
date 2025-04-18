@@ -33,7 +33,14 @@ The following code should be put into your `scripts.js` file:
   import('https://da.live/scripts/dapreview.js').then(({ default: daPreview }) => daPreview(loadPage));
 }());
 ```
-This is an immediately-invoked function expression (IIFE) that will load `dapreview.js` if the dapreview query param is present.
+This is an immediately-invoked function expression (IIFE) that will load `dapreview.js` _**if**_ the dapreview query param is present.
+
+**Notes:**
+1. It does not impact performance.
+2. It will load a CSS file to create a consistent experience (disable links).
+3. It will create a bi-directional communication with DA.
+4. It tells DA to resize the iframe if the page height changes.
+5. Please use the query param to set a body class if you are running into VH + infinite height issues.
 
 ### 404.html
 **Find**
