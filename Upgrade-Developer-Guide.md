@@ -16,6 +16,7 @@ Upgrading a site from SharePoint or Google Drive is a low complexity task. Despi
     1. DA Config - Used for DA permissions and DA feature flagging (UE, AEM Assets, etc.)
     2. Edge Delivery Config - Used for CDN info, preview and publish permissions, api keys, etc. 
 11. **Spreadsheets** - DA's sheet editor is not meant to be an Excel replacement. It's good for about 5,000 rows (YMMV). If you believe your project has complex sheet needs: conditional formatting, formulas, a lot of data, please use Edge Delivery's content overlay feature. More on this below.
+12. **Spreadsheets** - Helix cannot accept a named single sheet from DA. If you use named single sheets, we recommend adding another empty sheet or adjusting your code.
 
 ### Additional resources
 1. We have an end to end upgrade guide for business practitioners here: https://da.live/docs/administration/upgrade
