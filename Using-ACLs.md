@@ -1,5 +1,3 @@
-_**Note that this feature is currently under development and not yet released**_
-
 Each folder and document in DA can have Access Control definitions. This allows an administrator to specify who can see documents and who can edit.
 
 ## Declaring ACLs
