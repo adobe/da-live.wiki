@@ -11,11 +11,12 @@ curl  -X POST \
   'https://admin.hlx.page/status/geometrixx/outdoors/main/index' \
   --header 'Accept: */*' \
   --header 'X-Auth-Token: {{YOUR_AEM_ADMIN_API_TOKEN}}' \
+  --header 'Accept-Encoding: gzip' \
   --header 'Content-Type: application/json' \
   --data-raw '{
     "pathsOnly": true,
     "select": [
-      "preview"
+      "live"
     ],
     "paths": [
       "/*"
