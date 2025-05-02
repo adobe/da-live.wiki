@@ -56,7 +56,7 @@ The properties panel will be empty as the block has no instrumentation yet.
 Inspect the call response via the "preview" tab, it should look similar to:
 <img width="1704" alt="Screenshot 2025-05-02 at 09 55 41" src="https://github.com/user-attachments/assets/99fd571e-3c84-473c-acd9-804ba261aa80" />
 
-You we get a detailed list of the parsed block content with CSS selectors. These CSS selectors are needed for the next step to create the component definition and component model of you block.
+You we get a detailed list of the parsed block content with CSS selectors. These CSS selectors are needed for the next step to create the component definition and component model of your block.
 
 7. ...
 
