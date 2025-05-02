@@ -58,7 +58,11 @@ Inspect the call response via the "preview" tab, it should look similar to:
 
 You we get a detailed list of the parsed block content with CSS selectors. These CSS selectors are needed for the next step to create the component definition and component model of your block.
 
-7. ...
+7. Create the block instrumentation
+Within you project in the block folder next to the block CSS & JavaScript files create an _<blockname>.json file. The JSON file has 3 arrays:
+    * `definitions`: enables the block for the Universal Editor. The `id` corresponds to block name. Each block has a `da` plugin which defines the initial content structure used by the block when added to the page.
+    * `models`: defines all the fields of the UE properties panel, including field type, behavior and validation. Fields are linked to the content of the block via one CSS selector of the previous step
+    * `filters`: is only used for container blocks (like Cards or Accordion block), otherwise an empty array.
 
 8. Push the branch
 
