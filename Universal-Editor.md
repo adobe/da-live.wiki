@@ -62,11 +62,18 @@ You we get a detailed list of the parsed block content with CSS selectors. These
 Within you project in the block folder next to the block CSS & JavaScript files create an _<blockname>.json file. The JSON file has 3 arrays:
     * `definitions`: enables the block for the Universal Editor. The `id` corresponds to block name. Each block has a `da` plugin which defines the initial content structure used by the block when added to the page.
     * `models`: defines all the fields of the UE properties panel, including field type, behavior and validation. Fields are linked to the content of the block via one CSS selector of the previous step
-    * `filters`: is only used for container blocks (like Cards or Accordion block), otherwise an empty array.
+    * `filters`: is only used for container blocks (like [Cards](https://github.com/aemsites/da-block-collection/blob/main/blocks/cards/_cards.json) or [Accordion](https://github.com/aemsites/da-block-collection/blob/main/blocks/accordion/_accordion.json) block), otherwise an empty array.
+
+For examples see the [da-blockcollection](https://github.com/aemsites/da-block-collection) and review the UE documentation on the available field types and options.
 
 8. Push the branch
 
 9. Change the UE URL to you branch and test
+Open UE for your DA site and change the URL to the created branch.
+
+### Related UE docs
+* https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/developing/universal-editor/component-definition
+* https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/developing/universal-editor/field-types
 
 ## FAQ
 ### Can I edit the same document in both editors?
