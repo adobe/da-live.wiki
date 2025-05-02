@@ -2,12 +2,15 @@ Universal Editor is supported on Author Bus via Adobe's Early Access Technology 
 
 ## Requirements
 1. You have a "DX Handle" - ie. `@nameofmycompany` (found in the URL on `experience.adobe.com`)
-2. You have a site on da.live.
-3. You have AB-compatible UE instrumentation
+2. You IMS Org / DX Handle has Universal Editor enabled (this currently requieres AEM Sites credits)
+3. You have a site on da.live.
+4. You have AB-compatible UE instrumentation
     1. `component-models.json`
     2. `component-definitions.json`
     3. `component-filters.json`
     4. Any code necessary to make an intuitive authoring experience
+
+For 4. see details below.
 
 **Note:** [da-block-collection](https://github.com/aemsites/da-block-collection) already comes with all UE instrumentation baked in. If you want to get a sense of how much effort it is to add to your own project, please see the original UE [pull request here](https://github.com/aemsites/da-block-collection/pull/7).
 
@@ -22,6 +25,31 @@ editor.path  | /site/path/to/content=https://experience.adobe.com/#/@adobecomdx/
 2. Note the `@adobecomdx` handle. You will need to supply your own.
 3. Note the final hostname after `/canvas/`. You will need to update this to match your project's subdomain + ue.da.live.
 
+## Enable your project
+
+As noted above starting with [da-block-collection](https://github.com/aemsites/da-block-collection) which already comes with all UE instrumentation baked in is a good idea.
+
+Additional UE instrumentation might be needed for you custom blocks. It is recommended to do this in a branch of your project. This is how you can easily add them:
+
+1. Add the block for a (test) page.
+This can be done with the document editor. If the block supports different format or block options it is recommended to add each version.
+
+2. Open the page in Universal Editor
+
+3. Navigate to the content tree in UE and select the block
+
+4. Open developer console and change to the network tab
+
+5. Open the block properties
+
+6. Inspect the /details call
+
+7. ...
+
+8. Push the branch
+
+9. Change the UE URL to you branch and test
+
 ## FAQ
 ### Can I edit the same document in both editors?
 Yes.
@@ -32,6 +60,9 @@ No. If you go with one path today, you can change change at any point down the r
 ### Are plugins, extensions, etc. compatible between the two editors?
 As of today, these are different implementations. Please reach out if you have an existing plugin / extension you would like in a different editing context.
 
+### Do I need to create UE instrumentation for sections, default content or images.
+No. This is already done for you in the [da-block-collection](https://github.com/aemsites/da-block-collection) and can be copied more or less one to one.
+
 ### Can I edit content fragments with UE on AB.
 At the time of this writing, no.
 
@@ -39,7 +70,7 @@ At the time of this writing, no.
 No. XWalk is still the official, non-early access, expression of Universal Editor.
 
 ### If I want to move from XWalk to UE on AB, can I do this?
-It's early days, but in theory: yes. Please reach out to the team for additional assistance.
+It's early days, but in theory: yes. The UE instrumentation of your blocks can be mostly reused with some minor adjustments. Please reach out to the team for additional assistance.
 
 ### I am a partner, how should I help my customer decide a direction?
 First, there is never a right or wrong direction, but a mismatch of needs vs feature set. Adobe's stance is to pick the content repository and editing interface that *actual* authors want to use. As a partner, you should provide the benefits of each authoring modality (WYSIWYG, Forms, Document), let actual authors try each for themselves, and guide them based off their needs and feedback from their experiences.
