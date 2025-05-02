@@ -2,13 +2,14 @@ Universal Editor is supported on Author Bus via Adobe's Early Access Technology 
 
 ## Requirements
 1. You have a "DX Handle" - ie. `@nameofmycompany` (found in the URL on `experience.adobe.com`)
-2. You IMS Org / DX Handle has Universal Editor enabled (this currently requieres AEM Sites credits)
+2. Your IMS Org / DX Handle has Universal Editor enabled (this currently requieres AEM Sites credits)
 3. You have a site on da.live.
 4. You have AB-compatible UE instrumentation
     1. `component-models.json`
     2. `component-definitions.json`
     3. `component-filters.json`
     4. Any code necessary to make an intuitive authoring experience
+5. Currently we support Chrome and Safari browsers only.
 
 For 4. see details below.
 
@@ -35,14 +36,27 @@ Additional UE instrumentation might be needed for you custom blocks. It is recom
 This can be done with the document editor. If the block supports different format or block options it is recommended to add each version.
 
 2. Open the page in Universal Editor
+The page should full render in UE already.
 
 3. Navigate to the content tree in UE and select the block
+The overall site structure is automatically detected by UE. This includes all the block. Blocks in your project without UE instrumentation will be shown as "<block name> (no definition)".
+<img width="451" alt="Screenshot 2025-05-02 at 09 54 14" src="https://github.com/user-attachments/assets/aca04c82-3369-4802-ac45-9e9459477481" />
+
 
 4. Open developer console and change to the network tab
 
 5. Open the block properties
+<img width="451" alt="Screenshot 2025-05-02 at 09 54 23" src="https://github.com/user-attachments/assets/c2947798-b935-4fe6-a6a6-a3949d8f520b" />
 
-6. Inspect the /details call
+The properties panel will be empty as the block has no instrumentation yet.
+
+6. Inspect the /details call via the network tab
+<img width="1700" alt="Screenshot 2025-05-02 at 09 55 14" src="https://github.com/user-attachments/assets/17abe37f-36d5-47ed-978c-3d8e36d597fd" />
+
+Inspect the call response via the "preview" tab, it should look similar to:
+<img width="1704" alt="Screenshot 2025-05-02 at 09 55 41" src="https://github.com/user-attachments/assets/99fd571e-3c84-473c-acd9-804ba261aa80" />
+
+You we get a detailed list of the parsed block content with CSS selectors. These CSS selectors are needed for the next step to create the component definition and component model of you block.
 
 7. ...
 
