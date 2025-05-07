@@ -23,6 +23,7 @@ curl  -X POST \
     ]
 }'
 ```
+Note: you can also select "preview" if you would like aem.page content.
 
 This will return a response with a "self" property:
 ```json
