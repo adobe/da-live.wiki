@@ -76,11 +76,9 @@ For examples see the [da-blockcollection](https://github.com/aemsites/da-block-c
 9. Change the UE URL to you branch and test
 Open UE for your DA site and change the URL to the created branch.
 
-## Use a custom page template for new pages
+## Custom page template for new pages
 
-This is an optional configuration if you want to use custom page templates. 
-
-Page templates are used when creating new pages. By default, an empty page with only one section is always created.
+Page templates are used when creating new pages. By default, an empty page with only one section is always created. This is an optional configuration if you want to use custom page templates. 
 
 If you want to create pages with initial content or layout, you can create 1 or more page templates. These are simply HTML files in the project Git repository. See https://github.com/mhaack/special-project/blob/main/scripts/ue-template.html. The templates are registered in DA site or org properties on a specific path. A project can use multiple page templates e.g. per language or region or sub site area. See screenshot:
 
