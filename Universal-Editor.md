@@ -59,10 +59,15 @@ Inspect the call response via the "preview" tab, it should look similar to:
 You we get a detailed list of the parsed block content with CSS selectors. These CSS selectors are needed for the next step to create the component definition and component model of your block.
 
 7. Create the block instrumentation
+
+To register a new block for UE, 3 configurations are required for the corresponding JSON files. 
+
 Within you project in the block folder next to the block CSS & JavaScript files create an _<blockname>.json file. The JSON file has 3 arrays:
     * `definitions`: enables the block for the Universal Editor. The `id` corresponds to block name. Each block has a `da` plugin which defines the initial content structure used by the block when added to the page.
     * `models`: defines all the fields of the UE properties panel, including field type, behavior and validation. Fields are linked to the content of the block via one CSS selector of the previous step
     * `filters`: is only used for container blocks (like [Cards](https://github.com/aemsites/da-block-collection/blob/main/blocks/cards/_cards.json) or [Accordion](https://github.com/aemsites/da-block-collection/blob/main/blocks/accordion/_accordion.json) block), otherwise an empty array.
+
+Finally, the block must be made “known”. This means it must be added to the section filter list in /models/_section.json.
 
 For examples see the [da-blockcollection](https://github.com/aemsites/da-block-collection) and review the UE documentation on the available field types and options.
 
@@ -71,7 +76,19 @@ For examples see the [da-blockcollection](https://github.com/aemsites/da-block-c
 9. Change the UE URL to you branch and test
 Open UE for your DA site and change the URL to the created branch.
 
-### Related UE docs
+## Use a custom page template for new pages
+
+This is an optional configuration if you want to use custom page templates. 
+
+Page templates are used when creating new pages. By default, an empty page with only one section is always created.
+
+If you want to create pages with initial content or layout, you can create 1 or more page templates. These are simply HTML files in the project Git repository. See https://github.com/mhaack/special-project/blob/main/scripts/ue-template.html. The templates are registered in DA site or org properties on a specific path. A project can use multiple page templates e.g. per language or region or sub site area. See screenshot:
+
+![Screenshot 2025-05-09 at 14 46 07](https://github.com/user-attachments/assets/bf21ddac-0e07-4265-952c-a8080c8262a4)
+
+
+
+## Related UE docs
 * https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/developing/universal-editor/component-definition
 * https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/developing/universal-editor/field-types
 
