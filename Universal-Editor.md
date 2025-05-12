@@ -76,6 +76,14 @@ For examples see the [da-blockcollection](https://github.com/aemsites/da-block-c
 9. Change the UE URL to you branch and test
 Open UE for your DA site and change the URL to the created branch.
 
+## Using block options
+
+Some blocks may support one or more block options. Instead of authors writing the block class names in the block header, we have a nice way to achieve this with the Universal Editor.
+
+You can either provide your authors with a block options field. This is usually a single or multiple select component, depending on the block options supported by the block. Of course, a simple text field will also work, but this is rather inconvenient for the author. Unlike content components, block options are not defined by a CSS selected as a name in the component models. The fields are simply named `classes`.
+
+You can also configure multiple block options fields to support more complex combinations. These fields must start with `classes_` and will be combined into a class list during rendering.
+
 ## Custom page template for new pages
 
 Page templates are used when creating new pages. By default, an empty page with only one section is always created. This is an optional configuration if you want to use custom page templates. 
