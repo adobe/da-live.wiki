@@ -62,12 +62,12 @@ You we get a detailed list of the parsed block content with CSS selectors. These
 
 To register a new block for UE, 3 configurations are required for the corresponding JSON files. 
 
-Within you project in the block folder next to the block CSS & JavaScript files create an _<blockname>.json file. The JSON file has 3 arrays:
+Within you project in the block folder next to the block CSS & JavaScript files create an `<blockname>.json` file with `/ue/models/blocks`. The JSON file has 3 arrays:
     * `definitions`: enables the block for the Universal Editor. The `id` corresponds to block name. Each block has a `da` plugin which defines the initial content structure used by the block when added to the page.
     * `models`: defines all the fields of the UE properties panel, including field type, behavior and validation. Fields are linked to the content of the block via one CSS selector of the previous step
-    * `filters`: is only used for container blocks (like [Cards](https://github.com/aemsites/da-block-collection/blob/main/blocks/cards/_cards.json) or [Accordion](https://github.com/aemsites/da-block-collection/blob/main/blocks/accordion/_accordion.json) block), otherwise an empty array.
+    * `filters`: is only used for container blocks (like [Cards](https://github.com/aemsites/da-block-collection/blob/main/ue/models/blocks/cards.json) or [Accordion](https://github.com/aemsites/da-block-collection/blob/main/ue/models/blocks/accordion.json) block), otherwise an empty array.
 
-Finally, the block must be made “known”. This means it must be added to the section filter list in /models/_section.json.
+Finally, the block must be made “known”. This means it must be added to the section filter list in `/ue/models/section.json`.
 
 For examples see the [da-blockcollection](https://github.com/aemsites/da-block-collection) and review the UE documentation on the available field types and options.
 
@@ -75,6 +75,16 @@ For examples see the [da-blockcollection](https://github.com/aemsites/da-block-c
 
 9. Change the UE URL to you branch and test
 Open UE for your DA site and change the URL to the created branch.
+
+## Additiononal Scripts for UE
+
+In some situations, it is necessary to execute additional JavaScript code only when the page is loaded using the Universal Editor.
+
+The most common cases for this are:
+- A block of code that modifies the DOM in such a way that the UE instrumentation (data attributes) is lost. For example, if the code replaces a block `div` with an `ul/li`.
+The block needs to react to author actions while loaded inside the editor. For example, an accordion should expand the selected item, or a carousel should jump to the selected item and stop autoscrolling while being edited.
+
+This can be achieved by loading extra JavaScript code via `ue.js`. See the [ue.js of the block collection](https://github.com/aemsites/da-block-collection/blob/main/ue/scripts/ue.js) with examples for both cases explained above.
 
 ## Using block options
 
@@ -84,15 +94,13 @@ You can either provide your authors with a block options field. This is usually 
 
 You can also configure multiple block options fields to support more complex combinations. These fields must start with `classes_` and will be combined into a class list during rendering.
 
-## Custom page template for new pages
+## Custom page template for new pages (optional)
 
 Page templates are used when creating new pages. By default, an empty page with only one section is always created. This is an optional configuration if you want to use custom page templates. 
 
 If you want to create pages with initial content or layout, you can create 1 or more page templates. These are simply HTML files in the project Git repository. See https://github.com/mhaack/special-project/blob/main/scripts/ue-template.html. The templates are registered in DA site or org properties on a specific path. A project can use multiple page templates e.g. per language or region or sub site area. See screenshot:
 
 ![Screenshot 2025-05-09 at 14 46 07](https://github.com/user-attachments/assets/bf21ddac-0e07-4265-952c-a8080c8262a4)
-
-
 
 ## Related UE docs
 * https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/developing/universal-editor/component-definition
