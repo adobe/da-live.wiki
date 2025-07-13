@@ -1,1 +1,0 @@
-https://docs.da.live/developers/guides/developing-apps-and-plugins
