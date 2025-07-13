@@ -1,1 +1,1 @@
-https://docs.da.live/authors/reference/about
+All DA documentation has been moved to: https://docs.da.live
